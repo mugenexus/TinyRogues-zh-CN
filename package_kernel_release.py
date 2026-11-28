@@ -10,7 +10,7 @@ import tempfile
 import zipfile
 from pathlib import Path
 
-from build_kernel_preview import METADATA, RESOURCE, build, checked_path, digest
+from build_kernel_preview import build, checked_path, digest
 
 
 def package(vanilla, archive, decoded, installed, output):
@@ -39,7 +39,10 @@ def package(vanilla, archive, decoded, installed, output):
                     raise ValueError(f"Build differs from Steam installation: {rel}")
                 delta = payload / checked_path(row["delta"])
                 delta.parent.mkdir(parents=True, exist_ok=True)
-                if rel in {RESOURCE, METADATA}:
+                # Native UI-slot changes also need a fresh delta. Decide by
+                # content so future changed targets cannot silently reuse an
+                # older delta from the community input archive.
+                if expected != row['after']['sha256']:
                     subprocess.run([str(decoder), "-e", "-s", str(vanilla / rel),
                                     str(target), str(delta)], check=True)
                     row["after"] = {"sha256": expected, "size": target.stat().st_size}

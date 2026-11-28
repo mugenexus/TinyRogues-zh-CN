@@ -1,0 +1,27 @@
+name: Translation checks
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  regression:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Run text and binary-format regression tests
+        run: python -m unittest -v test_kernel_missing_translations test_runtime_translation test_unity_typetree_reader test_kernel_localized_slots test_kernel_terminology
+      - name: Check all CSV control signatures
+        shell: pwsh
+        run: ./test_build_control_signature.ps1
+      - name: Check tooltip formatting with the .NET formatter
+        shell: pwsh
+        run: ./test_tooltip_formats.ps1
+      - name: Check whitespace
+        run: git show --format= --check HEAD

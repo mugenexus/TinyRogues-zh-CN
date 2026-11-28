@@ -2,6 +2,8 @@
 .dotnet-home/
 .learnings/
 .vs/
+.venv/
+__pycache__/
 **/bin/
 **/obj/
 

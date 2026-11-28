@@ -11,9 +11,18 @@ from pathlib import Path, PurePosixPath
 
 import UnityPy
 
+from kernel_missing_translations import (
+    MISSING_LITERAL_EDITS, MISSING_RESOURCE_EDITS, DIALOGUE_OBJECT_ID, patch_dialogue_raw, merge_literal_edits,
+)
+from kernel_localized_slots import append_ui_literals, patch_native_file
+from kernel_font_alignment import FONT_RESOURCE, patch_font_resource
+from kernel_terminology import TERM_ASSET_EDITS, patch_term_asset
+from kernel_tooltip_clarity import PERCENTAGE_RESOURCE_PAIRS
+
 
 RESOURCE = Path("Tiny Rogues_Data/resources.assets")
 METADATA = Path("Tiny Rogues_Data/il2cpp_data/Metadata/global-metadata.dat")
+NATIVE = Path('GameAssembly.dll')
 METADATA_BASE_HASH = "2b25d17ec7d67e50ad441c0b5d45c206ac27b812692d28123a50455b0cff419f"
 LITERAL_EDITS = {
     17984: ("+1 <color=#FF008CFF>魔法寻获</color><Magic_Find>",
@@ -302,6 +311,11 @@ for object_id, edits in {
 COLOR_TAG = re.compile(r'<color=#[0-9A-Fa-f]{6}(?:[0-9A-Fa-f]{2})?>')
 NUMBER = re.compile(r'[+-]?\d+(?:\.\d+)?%?')
 
+# Compose the reviewed follow-ups with the unchanged upstream build rules.
+LITERAL_EDITS = merge_literal_edits(LITERAL_EDITS, MISSING_LITERAL_EDITS)
+for object_id, edits in MISSING_RESOURCE_EDITS.items():
+    EDITS[object_id] = EDITS.get(object_id, ()) + edits
+
 
 def digest(path):
     with path.open("rb") as handle:
@@ -320,18 +334,21 @@ def unity_string(text, endian):
     return struct.pack(endian + "I", len(encoded)) + encoded + b"\0" * (-len(encoded) % 4)
 
 
-def patch_resources(source, target):
+def patch_resources(source, target, edits_by_object=None):
     env = UnityPy.load(str(source))
     objects = {obj.path_id: obj for obj in env.objects}
     expected = {}
-    for object_id, edits in EDITS.items():
+    for object_id, edits in (EDITS if edits_by_object is None else edits_by_object).items():
         obj = objects[object_id]
         if obj.type.name != "MonoBehaviour":
             raise ValueError(f"Unexpected object type: {object_id}")
         raw = obj.get_raw_data()
         for old, new, count in edits:
+            control_new = new
+            if (old, new) in PERCENTAGE_RESOURCE_PAIRS:
+                control_new = new.replace('(+x0%x1)', '(xx0x1)').replace('(+x0%)', '(xx0)')
             old_tokens = sorted(TOKENS.findall(COLOR_TAG.sub("<color>", old)))
-            new_tokens = sorted(TOKENS.findall(COLOR_TAG.sub("<color>", new)))
+            new_tokens = sorted(TOKENS.findall(COLOR_TAG.sub("<color>", control_new)))
             if object_id == 55869:
                 # The original repeats the stamina label and icon three times.
                 for token in ("<color>", "</color>", "<Stamina>"):
@@ -339,7 +356,7 @@ def patch_resources(source, target):
                     old_tokens.remove(token)
             if old_tokens != new_tokens:
                 raise ValueError(f"Control tokens changed: {object_id}")
-            if NUMBER.findall(re.sub(r'<[^>]+>', '', old)) != NUMBER.findall(re.sub(r'<[^>]+>', '', new)):
+            if NUMBER.findall(re.sub(r'<[^>]+>', '', old)) != NUMBER.findall(re.sub(r'<[^>]+>', '', control_new)):
                 raise ValueError(f"Numeric values changed: {object_id}")
             old_blob = unity_string(old, obj.reader.endian)
             offsets = [m.start() for m in re.finditer(re.escape(old_blob), raw)]
@@ -348,6 +365,13 @@ def patch_resources(source, target):
             raw = raw.replace(old_blob, unity_string(new, obj.reader.endian))
         obj.set_raw_data(raw)
         expected[object_id] = raw
+
+    dialogue = objects[DIALOGUE_OBJECT_ID]
+    if dialogue.type.name != 'TextAsset':
+        raise ValueError('Unexpected dialogue asset type')
+    raw = patch_dialogue_raw(dialogue.get_raw_data(), dialogue.read().m_Script, dialogue.reader.endian)
+    dialogue.set_raw_data(raw)
+    expected[DIALOGUE_OBJECT_ID] = raw
 
     with target.open("xb") as handle:
         handle.write(env.file.save())
@@ -388,7 +412,7 @@ def patch_metadata(source, target):
         if literal(updated, index) != expected:
             raise ValueError(f"Unexpected rebuilt literal: {index}")
     with target.open("xb") as handle:
-        handle.write(updated)
+        handle.write(append_ui_literals(bytes(updated)))
 
 
 def build(game, archive, decoded, output):
@@ -419,6 +443,12 @@ def build(game, archive, decoded, output):
             patch_resources(decoded / path, target)
         elif path == METADATA:
             patch_metadata(decoded / path, target)
+        elif path == NATIVE:
+            patch_native_file(decoded / path, target)
+        elif path == FONT_RESOURCE:
+            patch_font_resource(decoded / path, target)
+        elif path in TERM_ASSET_EDITS:
+            patch_term_asset(decoded / path, target, TERM_ASSET_EDITS[path])
         else:
             source = (decoded if path in patched else game) / path
             shutil.copyfile(source, target)
