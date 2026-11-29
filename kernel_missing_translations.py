@@ -16,6 +16,10 @@ from kernel_tooltip_clarity import (
 
 
 MISSING_LITERAL_EDITS = {
+    8874: ('Random ', '随机'),
+    2313: ('<mtop>Price:', '<mtop>价格：'),
+    # EquipmentType.Charm category label, following main's Charm/Talisman split.
+    18576: ('护符', '符咒'),
     3988: ("Choose a Companion<sprite name=Companion> to level up.\n",
            "选择一个伙伴<sprite name=Companion>升级。\n"),
     3989: ("Choose a Companion<sprite name=Companion> to summon.",

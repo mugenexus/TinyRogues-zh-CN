@@ -12,6 +12,8 @@ jobs:
     runs-on: windows-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -24,4 +26,14 @@ jobs:
         shell: pwsh
         run: ./test_tooltip_formats.ps1
       - name: Check whitespace
-        run: git show --format= --check HEAD
+        shell: pwsh
+        env:
+          PR_BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          CHECK_HEAD_SHA: ${{ github.event.pull_request.head.sha || github.sha }}
+        run: |
+          if ($env:PR_BASE_SHA) {
+            git diff --check "$($env:PR_BASE_SHA)...$($env:CHECK_HEAD_SHA)"
+          } else {
+            git show --format= --check $env:CHECK_HEAD_SHA
+          }
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }

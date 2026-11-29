@@ -30,6 +30,8 @@
 
 ## 不需要游戏文件的检查
 
+随机装备奖励的跟进修复位于 `kernel_reward_choice_display.py`：将 `Shrines.LetChooseEquipmentItem.Apply` 的一处枚举拆词调用重定向到既有装备类型中文映射，保留原未知值回退；资源配置中的七类选项均覆盖。只改该显示调用的 5 字节，核对原调用和既有映射函数 SHA256，不改奖励抽取、图标、点击行为或内部类别标识。另补 `Random `／`Price:`，并使 `EquipmentType.Charm` 的显示标签与主分支「符咒」一致，保留 Talisman「护符」的区分。新增回归后共 30 项；完整中文标题、未知值回退与寄存器／栈保护另在本地用指令模拟核对，运行时初始化和字符串拼接使用受控桩，不代替 Unity 实机验证。
+
 Python 3.11 或更新版本，仓库根目录执行：
 
 ```powershell

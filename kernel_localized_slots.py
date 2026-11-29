@@ -9,6 +9,7 @@ import struct
 from kernel_missing_translations import read_literals
 from kernel_tooltip_clarity import WEAPON_BONUS_FORMAT, patch_lethal_tooltip
 from kernel_damage_type_display import patch_damage_type_display
+from kernel_reward_choice_display import patch_reward_choice_display
 
 NATIVE_BASE_HASH = 'a9c94ab4e8777d625ba84452f9cf4d964c586784fdbcd4f1eaff5b5043e0fc94'
 BASE_LITERAL_COUNT = 19124
@@ -128,7 +129,8 @@ def patch_native_data(data):
         raise ValueError('Unexpected native baseline for isolated UI strings')
     sections = pe_sections(data)
     updated = patch_lethal_tooltip(_patch_slots(data, UI_SLOTS, BASE_LITERAL_COUNT), sections)
-    return patch_damage_type_display(updated, sections)
+    updated = patch_damage_type_display(updated, sections)
+    return patch_reward_choice_display(updated, sections)
 
 
 def patch_native_file(source, target):
