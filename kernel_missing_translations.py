@@ -13,7 +13,6 @@ from kernel_preferred_terms import PREFERRED_LITERAL_EDITS, PREFERRED_RESOURCE_E
 from kernel_tooltip_clarity import (
     CLARITY_LITERAL_EDITS, CLARITY_RESOURCE_EDITS, LETHAL_LITERAL_EDIT, PERCENTAGE_RESOURCE_PAIRS,
 )
-from kernel_legacy_charm import LEGACY_CHARM_LITERAL_EDITS, LEGACY_CHARM_RESOURCE_EDITS
 
 
 MISSING_LITERAL_EDITS = {
@@ -48,7 +47,6 @@ MISSING_LITERAL_EDITS = {
     6132: ("Happy Holidays!", "节日快乐！"),
 }
 MISSING_LITERAL_EDITS.update(CLARITY_LITERAL_EDITS)
-MISSING_LITERAL_EDITS.update(LEGACY_CHARM_LITERAL_EDITS)
 
 # The shipped fallback font has no U+300C/U+300D glyphs. Use its existing curly
 # quote glyphs at these merchant-dialogue positions; wording is unchanged.
@@ -186,8 +184,6 @@ for object_id, edits in TERM_RESOURCE_EDITS.items():
 for object_id, edits in PREFERRED_RESOURCE_EDITS.items():
     MISSING_RESOURCE_EDITS[object_id] = MISSING_RESOURCE_EDITS.get(object_id, ()) + edits
 for object_id, edits in CLARITY_RESOURCE_EDITS.items():
-    MISSING_RESOURCE_EDITS[object_id] = MISSING_RESOURCE_EDITS.get(object_id, ()) + edits
-for object_id, edits in LEGACY_CHARM_RESOURCE_EDITS.items():
     MISSING_RESOURCE_EDITS[object_id] = MISSING_RESOURCE_EDITS.get(object_id, ()) + edits
 DIALOGUE_OBJECT_ID = 1975
 MISSING_DIALOGUE_EDITS = {
