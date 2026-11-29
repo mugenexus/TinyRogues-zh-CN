@@ -10,6 +10,10 @@ from kernel_tooltip_clarity import patch_lethal_tooltip, LETHAL_TOOLTIP_RVA, LET
 from kernel_damage_type_display import (
     _patch_display_argument, patch_damage_type_display, DISPLAY_RVA, DISPLAY_SOURCE, MAPPER_RVA,
 )
+from kernel_reward_choice_display import (
+    _patch_choice_call, patch_reward_choice_display, CHOICE_CALL_RVA,
+    CHOICE_CALL_SOURCE, EQUIPMENT_MAPPER_RVA,
+)
 
 
 def metadata(values):
@@ -47,6 +51,22 @@ def native_fixture():
 
 
 class LocalizedSlotsTest(unittest.TestCase):
+    def test_reward_choice_redirects_only_the_equipment_formatter_call(self):
+        source = b'prefix' + CHOICE_CALL_SOURCE + b'original-concat-and-reward-code'
+        sections = [{'rva': CHOICE_CALL_RVA, 'raw_offset': 6,
+                     'raw_size': len(source) - 6, 'flags': 0x60000020}]
+        result = _patch_choice_call(source, sections)
+        self.assertEqual(result[:6], source[:6])
+        self.assertEqual(result[11:], source[11:])
+        self.assertEqual(result[6], 0xE8)
+        self.assertEqual(CHOICE_CALL_RVA + 5 + struct.unpack_from('<i', result, 7)[0], EQUIPMENT_MAPPER_RVA)
+        for bad, mapping in ((result, sections), (source, []),
+                             (source, [{**sections[0], 'flags': 0x40000040}])):
+            with self.assertRaises(ValueError):
+                _patch_choice_call(bad, mapping)
+        with self.assertRaises(ValueError):
+            patch_reward_choice_display(source, sections)
+
     def test_damage_display_reuses_mapper_without_modifying_other_instructions(self):
         source = b'prefix' + DISPLAY_SOURCE + b'original-null-check-and-array-store'
         sections = [{'rva': DISPLAY_RVA, 'raw_offset': 6,
