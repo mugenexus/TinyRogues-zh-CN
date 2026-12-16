@@ -1,0 +1,42 @@
+{
+  "falcon": [
+    "Text",
+    "<color=#FFDB59><color=#FFDB59>Rare</color></color> <color=#808080>Companion</color>\nSummons <color=#26FF66>Falcon</color> Companions<sprite name=\"Companion\">.\n<color=grey>•Summon Limit:</color> <color=#00E61A>1</color><sprite name=\"Companion\"><color=#808080>\n•Attack Damage: </color><color=#00E61A>177 to 377</color> <color=#6E5442>Thrusting</color> <color=#808080>\n•Attack Speed: </color><color=#00E61A>1.50</color>\n<color=grey>•<indent=7px>Each Grants:</color> <color=#00E61A>+1</color> to <color=#A61FFF>Upgrade Level </color>of <color=#A61FFF>Weapons</color> that scale with <color=#26FF66>Dexterity</color></indent>",
+    "<size=82%><color=#FFDB59><color=#FFDB59>稀有</color></color> <color=#808080>同伴</color>\n召唤 <color=#26FF66>Falcon</color> 同伴<sprite name=\"Companion\">.\n<color=grey>•召唤上限:</color> <color=#00E61A>1</color><sprite name=\"Companion\"><color=#808080>\n•攻击伤害:  </color><color=#00E61A>177 至 377</color> <color=#6E5442>突刺</color> <color=#808080>\n•攻击速度:  </color><color=#00E61A>1.50</color>\n<color=grey>•<indent=7px>每个提供:</color> <color=#00E61A>+1</color> 至 <color=#A61FFF>升级等级 </color>of <color=#A61FFF>武器</color> that scale,作用于 <color=#26FF66>敏捷</color></indent></size>"
+  ],
+  "falcon_scaling": [
+    "Text",
+    "<color=#FFDB59><color=#FFDB59>Rare</color></color> <color=#808080>Companion</color>\nSummons <color=#26FF66>Falcon</color> Companions<sprite name=\"Companion\">.\n<color=grey>•Summon Limit:</color> <color=#00E61A>1</color><sprite name=\"Companion\"><color=#808080>\n•Damage Scaling: <color=#FF2666>6/40</color><color=#808080> | </color><color=#26FF66>6/40</color><color=#808080> | </color><color=#26B0FF>3/40</color></color><color=#808080>\n•Attack Damage: </color><color=#00E61A>177 to 377</color> <color=#6E5442>Thrusting</color> <color=#808080>\n•Attack Speed: </color><color=#00E61A>1.50</color>\n<color=grey>•<indent=7px>Each Grants:</color> <color=#00E61A>+1</color> to <color=#A61FFF>Upgrade Level </color>of <color=#A61FFF>Weapons</color> that scale with <color=#26FF66>Dexterity</color></indent>",
+    "<size=82%><color=#FFDB59><color=#FFDB59>稀有</color></color> <color=#808080>同伴</color>\n召唤 <color=#26FF66>Falcon</color> 同伴<sprite name=\"Companion\">.\n<color=grey>•召唤上限:</color> <color=#00E61A>1</color><sprite name=\"Companion\"><color=#808080>\n•属性加成: <color=#FF2666>6/40</color><color=#808080> | </color><color=#26FF66>6/40</color><color=#808080> | </color><color=#26B0FF>3/40</color></color><color=#808080>\n•攻击伤害:  </color><color=#00E61A>177 至 377</color> <color=#6E5442>突刺</color> <color=#808080>\n•攻击速度:  </color><color=#00E61A>1.50</color>\n<color=grey>•<indent=7px>每个提供:</color> <color=#00E61A>+1</color> 至 <color=#A61FFF>升级等级 </color>of <color=#A61FFF>武器</color> that scale,作用于 <color=#26FF66>敏捷</color></indent></size>"
+  ],
+  "sheriff": [
+    "Text",
+    "<color=#00B824>Set </color><color=#808080>Accessory</color><color=#808080>\n+5 Equip Load<sprite name=\"Arrow_Right\"><color=#00E61A>55</color>/82</color>\n•<color=#00E61A>+25%</color> Damage with Guns and Cannons<color=#00B824>\n2-Set: </color><color=#00B824>High Noon</color>\n<color=#00B824><sprite name=\"SubArrowGreen\">Sheriff Belt</color>\n<color=#808080><sprite name=\"SubArrowGrey\">Sheriff Boots</color><color=#808080>\n•<indent=7px><indent=7px><color=#00D608>Lucky Hits</color><sprite name=\"Luck\"> with Guns and Cannons deal <color=#00E61A>+100%</color> Damage. </indent></indent></color>",
+    "<size=82%><color=#00B824>套装 </color><color=#808080>饰品</color><color=#808080>\n+5 装备负重<sprite name=\"Arrow_Right\"><color=#00E61A>55</color>/82</color>\n•<color=#00E61A>+25%</color> 伤害,作用于 Guns和Cannons<color=#00B824>\n2件套:</color><color=#00B824>High Noon</color>\n<color=#00B824><sprite name=\"SubArrowGreen\">Sheriff Belt</color>\n<color=#808080><sprite name=\"SubArrowGrey\">Sheriff 靴子</color><color=#808080>\n•<indent=7px><indent=7px><color=#00D608>幸运命中s</color><sprite name=\"Luck\">,作用于 Guns和Cannons造成<color=#00E61A>+100%</color> 伤害. </indent></indent></color></size>"
+  ],
+  "snowburn": [
+    "Description Text",
+    "<color=#5FCDE4><color=#5FCDE4>Snowburn</color></color>\n<color=#808080>•Damage: </color><color=#00E61A>168 to 199</color> <color=#639CFF>Cold</color> <color=#808080>\n•Tick Speed: </color><color=#00E61A>2</color>\n<color=#808080>•Duration: </color><color=#00E61A>4</color> <color=#00E61A>seconds</color>\n<color=#808080>[<color=#A61FFF>Damage Over Time</color>] </color><color=#808080>[<color=#A61FFF><color=#A61FFF>Ailment</color></color>] </color><color=#808080>[<color=#FF3326><color=#FF3326>Burn</color></color>] </color><color=#808080>\n[<color=#FF0000>E</color><color=#FF7F00>l</color><color=#FFFF00>e</color><color=#00FF00>m</color><color=#0000FF>e</color><color=#9400D3>n</color><color=#FF0000>t</color><color=#FF7F00>a</color><color=#FFFF00>l</color>] </color><color=#808080>[<color=#A61FFF>Tick</color>]</color>",
+    "<color=#5FCDE4><color=#5FCDE4>Snowburn</color></color>\n<color=#808080>•伤害: </color><color=#00E61A>168 至 199</color> <color=#639CFF>冰霜</color> <color=#808080>\n•触发速度: </color><color=#00E61A>2</color>\n<color=#808080>•持续时间: </color><color=#00E61A>4</color> <color=#00E61A>秒</color>\n<color=#808080>[<color=#A61FFF>持续伤害</color>] </color><color=#808080>[<color=#A61FFF><color=#A61FFF>异常状态</color></color>] </color><color=#808080>[<color=#FF3326><color=#FF3326>燃烧</color></color>] </color><color=#808080>\n[元素] </color><color=#808080>[<color=#A61FFF>周期</color>]</color>"
+  ],
+  "pyromancer": [
+    "General Stats",
+    "Lvl 10 - Pyromancer",
+    "等级 10 - Pyromancer"
+  ],
+  "vitamin": [
+    "Text",
+    "<color=#808080>Consumable</color> | <color=#808080>Vitamin</color>\nGrants <color=#00E317>+1</color> <color=#26FF66>Dexterity</color>.",
+    "<size=82%><color=#808080>消耗品</color> | <color=#808080>Vitamin</color>\n获得<color=#00E317>+1</color> <color=#26FF66>敏捷</color>.</size>"
+  ],
+  "circus": [
+    "Text",
+    "<color=#00B824>Set </color><color=#808080>Body Armor</color><color=#808080>\n+20 Equip Load<sprite name=\"Arrow_Right\"><color=#00E61A>70</color>/85</color>\n•<color=#00E61A>+100%</color> <color=#DF7126>Taunt</color> Effect<color=#00B824>\n2-Set: </color><color=#00B824>Circus Spotlight</color>\n<color=#808080><sprite name=\"SubArrowGrey\">Clown Mask</color>\n<color=#00B824><sprite name=\"SubArrowGreen\">Clown Suit</color>\n<color=#808080><sprite name=\"SubArrowGrey\">Clown Shoes</color><color=#808080>\n•<indent=7px>Inflicts <color=#DF7126>Taunt</color> to all Enemies.</indent></color>",
+    "<size=82%><color=#00B824>套装 </color><color=#808080>身体护甲</color><color=#808080>\n+20 装备负重<sprite name=\"Arrow_Right\"><color=#00E61A>70</color>/85</color>\n•<color=#00E61A>+100%</color> <color=#DF7126>嘲讽</color> 效果<color=#00B824>\n2件套:</color><color=#00B824>Circus Spotlight</color>\n<color=#808080><sprite name=\"SubArrowGrey\">Clown Mask</color>\n<color=#00B824><sprite name=\"SubArrowGreen\">Clown Suit</color>\n<color=#808080><sprite name=\"SubArrowGrey\">Clown Shoes</color><color=#808080>\n•<indent=7px>施加<color=#DF7126>嘲讽</color> 至 all Enemies.</indent></color></size>"
+  ],
+  "brawler": [
+    "Trait Description",
+    "Grants <color=#00E61A>+20</color> Power per Actor in the Room.\n<color=grey>(<color=#00E61A>+20</color> total currently, up to +100)</color>\n<color=grey>(Actors are you, your Companions and Enemies.)</color>",
+    "<size=100%>获得 <color=#00E61A>+20</color> 威力,每个Actor in the Room.\n<color=grey>(<color=#00E61A>+20</color> total 当前, up 至 +100)</color>\n<color=grey>(Actors are you, your 同伴和Enemies.)</color></size>"
+  ]
+}

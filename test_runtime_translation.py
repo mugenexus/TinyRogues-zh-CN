@@ -1,10 +1,72 @@
+import json
+import re
 import unittest
 
-from audit_runtime_coverage import ROOT, flatten_decorated_ascii_runs, is_structured, load_pairs
-from audit_runtime_residuals import apply_fragments, load_exact, load_regex_pairs, translate
+from audit_runtime_coverage import ROOT, flatten_decorated_ascii_runs, is_structured, load_pairs, visible
+from audit_runtime_residuals import (
+    apply_fragments,
+    is_typing_prefix,
+    load_exact,
+    load_regex_pairs,
+    load_visible_exact,
+    residual_words,
+    translate,
+    translate_until_stable,
+)
 
 
 class RuntimeTranslationTest(unittest.TestCase):
+    def test_live_cards_preserve_values_and_icons_without_english(self):
+        cases = json.loads((ROOT / "testdata/runtime_cards.json").read_text(encoding="utf-8"))
+        exact = load_exact()
+        visible_exact = load_visible_exact(exact)
+        regexes = load_regex_pairs()
+        fragments = sorted(load_pairs(ROOT / "runtime_fragments_zh.txt"), key=lambda pair: -len(pair[0]))
+        structured = sorted(
+            fragments + load_pairs(ROOT / "runtime_item_fragments_zh.txt"), key=lambda pair: -len(pair[0])
+        )
+        numbers = re.compile(r"[+-]?\d+(?:\.\d+)?%?")
+        sprites = re.compile(r"<sprite\b[^>]+>")
+        expected = {
+            "sheriff": ("正午时分", "枪械和火炮", "警长腰带", "警长靴", "幸运命中"),
+            "brawler": ("每有一个单位", "威力", "上限", "同伴和敌人"),
+            "circus": ("马戏团聚光灯", "小丑服", "对所有敌人施加"),
+            "snowburn": ("雪灼",),
+            "vitamin": ("维生素",),
+            "pyromancer": ("火焰法师",),
+            "falcon": ("猎鹰", "升级等级", "敏捷"),
+            "falcon_scaling": ("猎鹰", "属性加成", "敏捷"),
+        }
+        for name, (component, original, mixed) in cases.items():
+            for source in (original, mixed):
+                variants = [source]
+                if name == "sheriff":
+                    variants.append(
+                        source.replace(">55</color>/82", ">61</color>/97")
+                        .replace("+25%", "+32.5%")
+                        .replace("+100%", "+150%")
+                        .replace('#808080><sprite name="SubArrowGrey">Sheriff',
+                                 '#00B824><sprite name="SubArrowGreen">Sheriff')
+                    )
+                if name == "brawler":
+                    variants.append(source.replace("+20", "+40").replace("+100", "+120"))
+                for variant in variants:
+                    with self.subTest(name=name, source=variant):
+                        result = translate_until_stable(
+                            component, variant, exact, visible_exact, regexes, fragments, structured
+                        )
+                        self.assertEqual(residual_words(result), [])
+                        self.assertEqual(numbers.findall(visible(result)), numbers.findall(visible(variant)))
+                        self.assertEqual(sprites.findall(result), sprites.findall(variant))
+                        for text in expected[name]:
+                            self.assertIn(text, result)
+
+    def test_completed_dynamic_dialogue_excludes_only_its_typing_prefix(self):
+        completed = {'ugh, a "round shield"? i offer 3 gold.'}
+        self.assertTrue(is_typing_prefix("Text", 'Ugh, a "<color=#808080>Roun</color>', completed))
+        self.assertFalse(is_typing_prefix("Text", 'Ugh, a "Knight Helmet"?', completed))
+        self.assertFalse(is_typing_prefix("Text", next(iter(completed)), completed))
+
     def test_grenadier_preserves_interval_and_damage(self):
         source = (
             "<color=#00E61A>Every 4 seconds </color> <color=#A61FFF>trigger</color> "

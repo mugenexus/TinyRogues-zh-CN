@@ -152,6 +152,8 @@ exact,Main Header,<color=#4CC2FF>Nunchaku +1</color>,live:_TmpUntranslated.txt
 exact,Main Header,<color=#4CC2FF>Reinforced Club +4</color>,live:_TmpUntranslated.txt
 exact,Main Header,<size=72%><color=#00B824>Cat Ears</color></size>,live:_TmpUntranslated.txt
 exact,Main Header,<size=72%><color=#00B824>Maid Costume</color></size>,live:_TmpUntranslated.txt
+exact,Main Header,<size=72%>Calcium</size>,live:_TmpUntranslated.txt
+exact,Main Header,Calcium,live:_TmpUntranslated.txt
 exact,Main Header,Cigarette,live:_TmpUntranslated.txt
 exact,Main Header,Flask Charge,live:_TmpUntranslated.txt
 exact,Main Header,Green Blossom,live:_TmpUntranslated.txt
@@ -209,6 +211,7 @@ exact,Text,Fair Lady,live:_TmpUntranslated.txt
 exact,Text,Farmer,live:_TmpUntranslated.txt
 exact,Text,GALAXY NEXUS ACTIVATED!,live:_TmpUntranslated.txt
 exact,Text,"Go,",live:_TmpUntranslated.txt
+exact,Text,Grave,live:_TmpUntranslated.txt
 exact,Text,HSssSssS！,live:_TmpUntranslated.txt
 exact,Text,Ha-,live:_TmpUntranslated.txt
 exact,Text,Hello there! You seem strong.\nNe,live:_TmpUntranslated.txt
@@ -363,11 +366,13 @@ regex,Description Text,"Upgrade Weapons\nand repair\n<color=#406E7D>Armor</color
 regex,Description Text,"Your Power: <color=#00E317>0</color>\n<sprite name=""SubArrow""><color=#00E317>+0%</color> Damage\n<sprite name=""SubArrow""><color=#00E317>+0%</color> Area Radius",live:_TmpUntranslated.txt
 regex,Input Alias,"E<sprite name=""Arrow_Right"">Use <color=#FCC926><color=#FCC926>Key</color><sprite name=""Key""></color>\nto open.",live:_TmpUntranslated.txt
 regex,Main Header,<color=#FFDB59>The Separator +1</color>,live:_TmpUntranslated.txt
+regex,Main Header,<size=72%><color=#4CC2FF>Pike +1</color></size>,live:_TmpUntranslated.txt
 regex,Main Header,<size=72%><color=#FFDB59>Demon King Blade +1</color></size>,live:_TmpUntranslated.txt
 regex,Main Header,<size=72%><color=#FFDB59>Rapier +1</color></size>,live:_TmpUntranslated.txt
 regex,Main Header,<size=72%><color=#FFDB59>The Separator +1</color></size>,live:_TmpUntranslated.txt
 regex,Main Header,<size=72%><color=#FFDB59>Thunderstorm Scroll +1</color></size>,live:_TmpUntranslated.txt
 regex,Splash Text,Vampire Count: 1,live:_TmpUntranslated.txt
+regex,Text,+1 <color=#26FF66>DEXTERITY</color>,live:_TmpUntranslated.txt
 regex,Text,+1 <color=#5ECCE3>LAWFUL</color>,live:_TmpUntranslated.txt
 regex,Text,+1 <color=#FF0000>EVIL</color>,live:_TmpUntranslated.txt
 regex,Text,+2 <color=#26B0FF>INT</color>,live:_TmpUntranslated.txt
@@ -384,7 +389,9 @@ regex,Text,"<color=#FCC926>Price:</color> <color=#FFFFFF>19</color> <color=#FCC9
 regex,Text,"<color=#FCC926>Price:</color> <color=#FFFFFF>4</color> <color=#FCC926><color=#FCC926>Gold</color><sprite name=""Gold""></color>",live:_TmpUntranslated.txt
 regex,Text,"<color=#FCC926>Price:</color> <color=#FFFFFF>5</color> <color=#FCC926><color=#FCC926>Gold</color><sprite name=""Gold""></color><sprite name=""Luck"">",live:_TmpUntranslated.txt
 regex,Text,"<color=#FCC926>Price:</color> <color=#FFFFFF>9</color> <color=#FCC926><color=#FCC926>Gold</color><sprite name=""Gold""></color><sprite name=""Curse"">",live:_TmpUntranslated.txt
+regex,Text,<color=#FF00FF><color=#FF00FF>Fierce</color>: </color><color=#00E61A>+10%</color> Damage,live:_TmpUntranslated.txt
 regex,Text,<color=#FF00FF><color=#FF00FF>Icy</color>: </color><color=#00E61A>+20</color> <color=#00E317>to</color> <color=#00E61A>30</color> <color=#639CFF>Cold Damage</color>,live:_TmpUntranslated.txt
+regex,Text,"<color=#FF00FF><color=#FF00FF>Illegal</color>: </color><color=#00E61A>+15%</color> <color=#FF3326>Critical Hit Chance</color><sprite name=""Critical_Hit"">",live:_TmpUntranslated.txt
 regex,Text,Refills <color=#00E317>1</color> Flask.,live:_TmpUntranslated.txt
 regex,Text,To open locked things!,live:_TmpUntranslated.txt
 regex,Text,"Ugh, a ""<color=#808080>Knight Helmet</color>""?\nI mean if you really\nwant to get rid of it...\nI offer <color=#FCC926>3 Gold</color> for it, deal?",live:_TmpUntranslated.txt
@@ -472,6 +479,7 @@ typing_prefix,Text,"Ugh, a ""<color=#808080>Knight Helmet</color>""?\nI mean if 
 typing_prefix,Text,"Ugh, a ""<color=#808080>Knight Helmet</color>""?\nI mean if you really\nwant to get rid of it...\nI offer <color=#FCC926>3 Gold</color> ",live:_TmpUntranslated.txt
 typing_prefix,Text,"Ugh, a ""<color=#808080>Knight Helmet</color>""?\nI mean if you really\nwant to get rid of it...\nI offer <color=#FCC926>3 Gold</color> for ",live:_TmpUntranslated.txt
 typing_prefix,Text,"Ugh, a ""<color=#808080>Knight Helmet</color>""?\nI mean if you really\nwant to get rid of it...\nI offer <color=#FCC926>3 Gold</color> for it, ",live:_TmpUntranslated.txt
+typing_prefix,Text,"Ugh, a ""<color=#808080>Knight Helmet</color>""?\nI mean if you really\nwant to get rid of it...\nI offer <color=#FCC926>3 Gold</color> for it, dea",live:_TmpUntranslated.txt
 typing_prefix,Text,"Ugh, a ""<color=#808080>Roun</color>",live:_TmpUntranslated.txt
 typing_prefix,Text,"Ugh, a ""<color=#808080>Round Sh</color>",live:_TmpUntranslated.txt
 typing_prefix,Text,"Ugh, a ""<color=#808080>Round Shield</color>",live:_TmpUntranslated.txt
@@ -494,6 +502,7 @@ typing_prefix,Text,"Ugh, a ""<color=#808080>Round Shield</color>""?\nI mean if y
 typing_prefix,Text,"Ugh, a ""<color=#808080>Round Shield</color>""?\nI mean if you really\nwant to get rid of it...\nI offer <color=#FCC926>3 Gold</color> f",live:_TmpUntranslated.txt
 typing_prefix,Text,"Ugh, a ""<color=#808080>Round Shield</color>""?\nI mean if you really\nwant to get rid of it...\nI offer <color=#FCC926>3 Gold</color> for i",live:_TmpUntranslated.txt
 typing_prefix,Text,"Ugh, a ""<color=#808080>Round Shield</color>""?\nI mean if you really\nwant to get rid of it...\nI offer <color=#FCC926>3 Gold</color> for it, ",live:_TmpUntranslated.txt
+typing_prefix,Text,"Ugh, a ""<color=#808080>Round Shield</color>""?\nI mean if you really\nwant to get rid of it...\nI offer <color=#FCC926>3 Gold</color> for it, deal",live:_TmpUntranslated.txt
 typing_prefix,Text,"Ugh, a ""<color=#808080>Round Shield</color>""?\nI mean if you really\nwant to get rid of it...\nI offer <color=#FCC926>3</color>",live:_TmpUntranslated.txt
 typing_prefix,Text,We ,live:_TmpUntranslated.txt
 typing_prefix,Text,What are you\n,live:_TmpUntranslated.txt
@@ -537,13 +546,21 @@ typing_prefix,Text,You know it!\nThat',live:_TmpUntranslated.txt
 typing_prefix,Text,You know it!\nThat's th,live:_TmpUntranslated.txt
 typing_prefix,Text,You know it!\nThat's the g,live:_TmpUntranslated.txt
 typing_prefix,Text,You know it!\nThat's the good ,live:_TmpUntranslated.txt
-uncovered,Text,<color=#FF00FF><color=#FF00FF>Fierce</color>: </color><color=#00E61A>+10%</color> Damage,live:_TmpUntranslated.txt
-uncovered,Text,"<color=#FF00FF><color=#FF00FF>Illegal</color>: </color><color=#00E61A>+15%</color> <color=#FF3326>Critical Hit Chance</color><sprite name=""Critical_Hit"">",live:_TmpUntranslated.txt
-uncovered,Text,"Ugh, a ""<color=#808080>Knight Helmet</color>""?\nI mean if you really\nwant to get rid of it...\nI offer <color=#FCC926>3 Gold</color> for it, dea",live:_TmpUntranslated.txt
-uncovered,Text,"Ugh, a ""<color=#808080>Round Shield</color>""?\nI mean if you really\nwant to get rid of it...\nI offer <color=#FCC926>3 Gold</color> for it, deal",live:_TmpUntranslated.txt
+uncovered,Description Text,"<color=#26FF66>Lethal Hits</color><sprite name=""Lethal_Hit""> deal\n<color=#00E317>x1.01</color> Damage per 1% <color=#FF3326>Health</color><sprite name=""Heart"">\nthe target is missing.",live:_TmpUntranslated.txt
+uncovered,Description Text,Quivers can only be used\nwith Bows and Crossbows.,live:_TmpUntranslated.txt
+uncovered,Main Header,<color=#4CC2FF>Minibee +1</color>,live:_TmpUntranslated.txt
+uncovered,Main Header,<size=72%><color=#4CC2FF>Knob Twiddler +1</color></size>,live:_TmpUntranslated.txt
+uncovered,Main Header,<size=72%><color=#4CC2FF>Minibee +1</color></size>,live:_TmpUntranslated.txt
+uncovered,Main Header,<size=72%>Bomb [x2]</size>,live:_TmpUntranslated.txt
+uncovered,Text,<color=#FF00FF><color=#FF00FF>Potent</color>: </color><color=#00E61A>x1.20</color> Top End Damage,live:_TmpUntranslated.txt
+uncovered,Text,Rat Merchant,live:_TmpUntranslated.txt
+uncovered,Text,To blow things up!,live:_TmpUntranslated.txt
+uncovered,Tooltip Title (TMP),HOLY DEVOTION,live:_TmpUntranslated.txt
+uncovered,Trait Title,Sharpshooter,live:_TmpUntranslated.txt
 visible_exact,Choice 1 (TMP),  <color=#808080>Red</color>,live:_TmpUntranslated.txt
 visible_exact,Main Header,<color=#00B824>Bomber Garb</color>,live:_TmpUntranslated.txt
 visible_exact,Main Header,<color=#00B824>Cat Ears</color>,live:_TmpUntranslated.txt
+visible_exact,Main Header,<color=#00B824>Clown Suit</color>,live:_TmpUntranslated.txt
 visible_exact,Main Header,<color=#00B824>Maid Costume</color>,live:_TmpUntranslated.txt
 visible_exact,Main Header,<color=#00B824>War Belt</color>,live:_TmpUntranslated.txt
 visible_exact,Main Header,<color=#00B824>Wedding Dress</color>,live:_TmpUntranslated.txt
@@ -568,6 +585,7 @@ visible_exact,Main Header,<color=#FFDB59>Handcuffs</color>,live:_TmpUntranslated
 visible_exact,Main Header,<color=#FFDB59>Paper Sheet</color>,live:_TmpUntranslated.txt
 visible_exact,Main Header,<color=#FFDB59>Sea Urchin Orb</color>,live:_TmpUntranslated.txt
 visible_exact,Main Header,<color=#FFDB59>War Fans</color>,live:_TmpUntranslated.txt
+visible_exact,Main Header,<size=72%><color=#00B824>Clown Suit</color></size>,live:_TmpUntranslated.txt
 visible_exact,Main Header,<size=72%><color=#4CC2FF>Bear Claw Necklace</color></size>,live:_TmpUntranslated.txt
 visible_exact,Main Header,<size=72%><color=#4CC2FF>Brick</color></size>,live:_TmpUntranslated.txt
 visible_exact,Main Header,<size=72%><color=#808080>Bandana</color></size>,live:_TmpUntranslated.txt

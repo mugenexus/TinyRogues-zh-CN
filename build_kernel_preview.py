@@ -25,6 +25,7 @@ METADATA = Path("Tiny Rogues_Data/il2cpp_data/Metadata/global-metadata.dat")
 NATIVE = Path('GameAssembly.dll')
 METADATA_BASE_HASH = "2b25d17ec7d67e50ad441c0b5d45c206ac27b812692d28123a50455b0cff419f"
 LITERAL_EDITS = {
+    2319: ("<rainbow>Elemental</rainbow>", "<rainbow>元素</rainbow>"),
     17984: ("+1 <color=#FF008CFF>魔法寻获</color><Magic_Find>",
             "+1 <color=#FF008CFF>珍品率</color><Magic_Find>"),
     692: ("##<color=#D77BBAFF>护符</color>", "##<color=#D77BBAFF>符咒</color>"),
@@ -157,7 +158,7 @@ EDITS = {
     ),
     53266: (
         ("你的<color=#A61FFFFF>攻击</color>获得(chance)在命中时<color=#A61FFFFF>触发</color>(actionName)，各造成(damage)点伤害。",
-         "你的<color=#A61FFFFF>攻击</color>命中时有 (chance) 几率<color=#A61FFFFF>触发</color> (actionName)，每枚造成 (damage) 点伤害。", 1),
+         "你的<color=#A61FFFFF>攻击</color>命中时有 (chance)<color=#A61FFFFF>触发</color> (actionName)，每枚造成 (damage)伤害。", 1),
     ),
     53261: (
         ("(*)<i>提供(+x0%)<color=#A61FFFFF>环绕物</color>范围。</i>\n(*)<i>你的<color=#A61FFFFF>环绕物</color>造成虚弱。</i>",

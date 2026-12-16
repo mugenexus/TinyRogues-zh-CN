@@ -410,10 +410,15 @@ def main() -> None:
         if row["status"] == "uncovered" and row["component"] == "Text"
     ]
     visible_texts = [visible(unescape(row["source"])).casefold() for row in text_rows]
+    candidate_texts = visible_texts + [
+        visible(unescape(row["source"])).casefold()
+        for row in rows
+        if row["component"] == "Text" and row["status"] in {"exact", "regex", "dialogue"}
+    ]
     for row, current in zip(text_rows, visible_texts):
         if any(
             len(other) > len(current) and other.startswith(current)
-            for other in visible_texts
+            for other in candidate_texts
         ):
             row["status"] = "typing_prefix"
 

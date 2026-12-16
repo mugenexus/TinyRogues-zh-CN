@@ -190,6 +190,12 @@ Many Bombs=大量炸弹
 Armory=军械库
 LEVEL UP!=升级！
 Character Panel=角色面板
+Calcium=钙
+Clown Suit=小丑服
+Pike=长矛
+Grave=坟墓
+获得 <color=#00E317>1</color>\n<color=#FCC926>Key</color>.=获得 <color=#00E317>1</color>\n<color=#FCC926>把钥匙</color>。
+玩得开心.\nHi-hi-hi-*咳嗽咳嗽*=玩得开心！\n嘻嘻嘻，咳咳！
 CHARACTER PANEL=角色面板
 Grenadier=投弹手
 Transcendence=超凡脱俗

@@ -44,10 +44,11 @@ CLARITY_RESOURCE_EDITS[52913] = (
      '(*)<i>每食用一份食物，伤害提高(+x0%x1) <g>（当前加成：(+x0%)）</g></i>', 2),
 )
 CLARITY_RESOURCE_EDITS[52381] = (
-    ('(xx0)高攻伤害', '高攻伤害提高(+x0%)', 1),
+    ('(xx0)高攻伤害', '最大伤害 (+x0%)', 1),
     ('每点<color=#FF2666FF>力量</color>提供(xx0x1)高攻伤害。\n<color=grey>（当前(xx0)）</color>',
-     '每点<color=#FF2666FF>力量</color>使高攻伤害提高(+x0%x1)。\n<color=grey>（当前加成：(+x0%)）</color>', 1),
+     '每点<color=#FF2666FF>力量</color>使最大伤害提高(+x0%x1)。\n<color=grey>（当前加成：(+x0%)）</color>', 1),
 )
+CLARITY_RESOURCE_EDITS[53753] = (('(xx0)高攻伤害', '最大伤害 (xx0)', 2),)
 PERCENTAGE_RESOURCE_PAIRS = {
     (old, new) for object_id in (52247, 52913, 52381)
     for old, new, _ in CLARITY_RESOURCE_EDITS[object_id]

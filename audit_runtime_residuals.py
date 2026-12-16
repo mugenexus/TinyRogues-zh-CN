@@ -41,6 +41,7 @@ ALLOWED_WORDS = {
     "BepInEx",
     "XUnity",
     "Steam",
+    "Xbox",
     "Discord",
     "RubyDev",
     "NaN",
@@ -264,13 +265,13 @@ def residual_words(value: str) -> list[str]:
     return sorted(set(words), key=str.casefold)
 
 
-def is_typing_prefix(component: str, source: str, exact: dict[str, str]) -> bool:
+def is_typing_prefix(component: str, source: str, completed_texts: set[str]) -> bool:
     if component != "Text" or CHINESE_RE.search(visible(source)):
         return False
     current = visible(source).casefold()
     return len(current) >= 3 and any(
         len(full) > len(current) and full.startswith(current)
-        for full in (visible(candidate).casefold() for candidate in exact)
+        for full in completed_texts
     )
 
 
@@ -297,10 +298,17 @@ def main() -> None:
             samples.setdefault((component, source), set()).add(history_label(path))
 
     rows: list[dict[str, str]] = []
+    completed_texts = {visible(source).casefold() for source in exact}
+    completed_texts.update(
+        visible(source).casefold()
+        for component, source in samples
+        if component == "Text"
+        and any(pattern.fullmatch(source) for pattern, _ in regex_pairs)
+    )
     for (component, source), files in samples.items():
         if is_technical(component, source):
             continue
-        if is_typing_prefix(component, source, exact):
+        if is_typing_prefix(component, source, completed_texts):
             continue
         translated = translate_until_stable(
             component,
@@ -337,7 +345,7 @@ def main() -> None:
             source = unescape(escaped_source)
             if is_technical(component, source):
                 continue
-            if is_typing_prefix(component, source, exact):
+            if is_typing_prefix(component, source, completed_texts):
                 continue
             translated = translate_until_stable(
                 component,
