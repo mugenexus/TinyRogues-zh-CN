@@ -63,7 +63,7 @@
     "SAVING FAILED": "保存失败",
     "RUN COULD NOT CONTINUE": "无法继续本局游戏",
     "Cut": "切割",
-    "Job:": "工作：",
+    "Job:": "副职：",
     "Alignment:": "阵营：",
     "Your Alignment grants no Damage bonuses or penalties.": "你的阵营不会提高或降低伤害。",
     "None": "无",
@@ -1002,7 +1002,7 @@
     "Lawful": "守序",
     "Chaotic": "混乱",
     "Neutral": "中立",
-    "Job": "职业",
+    "Job": "副职",
     "Tavern Drink Prices": "酒馆酒水价格",
     "Additional Encounter Enemies": "遭遇战额外敌人数",
     "Non-Elite Enemy": "非精英敌人",
@@ -5794,7 +5794,7 @@
     "Gain {0} whenever you buy an Item or pay for a Service from a [HideoutMember:Singular].": "每次购买物品或付费使用[HideoutMember:Singular]的服务时，获得{0}。",
     "Gain {0} {1} whenever a Harvest Effect triggers.": "每次触发收获效果时，获得{0}{1}。",
     "After you reach [Level] {1}, you gain {0}.": "达到[Level]{1}后，获得{0}。",
-    "{0} Stats from your [Job]": "{0}属性加成，来自你的[Job]",
+    "{0} Stats from your [Job]": "来自你[Job]的属性{0}",
     "Gain {0} whenever you gain permanent [Curse].": "每次获得永久[Curse]时，获得{0}。",
     "while full on [Stamina]": "[Stamina]全满时",
     "[Balloon:Plural] are replaced with Blimps that attack you.": "[Balloon:Plural]被会攻击你的飞艇取代。",
@@ -5968,7 +5968,8 @@
     "Salvaging grants {0} instead of [Scraps:Plural].": "分解不再提供[Scraps:Plural]，改为提供{0}。",
     "Salvaging grants {0} instead of [Scraps:Plural] {2}.": "{2}，分解不再提供[Scraps:Plural]，改为提供{0}。",
     "Salvaging grants {0} instead of [Scraps:Plural] at {1}x value.": "分解不再提供[Scraps:Plural]，改为按{1}倍价值提供{0}。",
-    "Salvaging grants {0} instead of [Scraps:Plural] at {1}x value {2}.": "{2}，分解不再提供[Scraps:Plural]，改为按{1}倍价值提供{0}。"
+    "Salvaging grants {0} instead of [Scraps:Plural] at {1}x value {2}.": "{2}，分解不再提供[Scraps:Plural]，改为按{1}倍价值提供{0}。",
+    "{0} Effect of your Job": "你的副职效果{0}"
   },
   "InteractionAndPrompts": {
     "Craft": "制作",
