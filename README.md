@@ -4,24 +4,30 @@
 
 请先确认 Steam 分支。Alpha 使用游戏原生语言包，正式版使用内核补丁，两者不能混装。
 
-## Alpha 原生语言包
+## Alpha 原生语言包（当前最新）
 
-[下载 Alpha 27520478 第 1 版](https://github.com/mugenexus/TinyRogues-zh-CN/releases/tag/alpha-27520478-r1) · [安装与还原说明](ALPHA.md)
+[下载最新发行版（Alpha 27520478 R1）](https://github.com/mugenexus/TinyRogues-zh-CN/releases/latest) · [详细安装与还原说明](ALPHA.md)
 
-发行包已直接打包整合版 `ChineseSimplified.json`（共 8,627 个字段，保留独立版 6,401 个字段译文，并结合《小小肉鸽》简体中文社区汉化 R2 补充 2,226 个字段），下载解压后直接复制到 `Tiny Rogues_Data\Content\Base\Languages` 即可，无需运行任何脚本或安装器。
+发行包已直接打包整合版 `ChineseSimplified.json`（共 8,627 个字段，保留独立版 6,401 个字段译文，并结合《小小肉鸽》简体中文社区汉化 R2 补充 2,226 个字段），下载解压后直接复制到 `Tiny Rogues_Data\Content\Base\Languages` 与 `English.json` 并排即可，无需运行任何脚本或安装器。
+
+<details>
+<summary>历史正式版内核汉化（v1.6.1）及其构建说明</summary>
+
+下方为旧正式版（非 Alpha 分支）离线内核汉化文档，不适用于 Alpha 原生语言包。
 
 当前内核版：`1.6.1`
 
 ## 内核汉化
 
 - **正式版使用离线内核汉化。** 不使用 BepInEx；旧动态版仅作为历史发行保留。
-- 从 [最新发行版](https://github.com/mugenexus/TinyRogues-zh-CN/releases/latest) 下载 `TinyRogues_zh_CN_v1.6.1_kernel.zip`。退出游戏；若曾装动态版，请先卸载，确保游戏文件为匹配的原版。
+- 从 [v1.6.1 发行版](https://github.com/mugenexus/TinyRogues-zh-CN/releases/tag/v1.6.1) 下载 `TinyRogues_zh_CN_v1.6.1_kernel.zip`。退出游戏；若曾装动态版，请先卸载，确保游戏文件为匹配的原版。
 - 解压到独立目录，在该目录执行 `python .\install.py "<Steam 游戏目录>"`。恢复原版时执行 `python .\install.py "<Steam 游戏目录>" --rollback`。Windows 下需要 Python；版本或文件哈希不匹配时不要强行覆盖。
 
 游戏会在运行时拼接不少物品和技能说明，有些词还来自独立的显示路径，导致运行时翻译反复出现漏译、混排和语序问题。因此，源码版采用离线内核汉化，直接修订游戏资源和文本表。游戏更新后需要重新校验底包；少数动态生成的英文名称仍待处理。
 
 - 术语对齐社区版：Charm 为「符咒」，Talisman 为「护符」，状态效果 Charm 仍为「魅惑」；Luck、Magic Find、Treasure Find 分别为「幸运」「珍品率」「掉宝率」。
 - [内核构建脚本](build_kernel_preview.py) 使用已解码的社区 9.14 离线补丁作为底包，并检查资源与文本表。仓库不附带游戏文件或社区底包。
+
 ## 构建与校验
 
 安装 Python 3.11 或更新版本及 `UnityPy`，准备与社区 9.14 补丁匹配的原版 Steam 游戏目录、社区 ZIP 和已解码的补丁目录。
@@ -34,6 +40,8 @@ python .\package_kernel_release.py "<原版游戏目录>" "<社区补丁 ZIP>" "
 两个输出路径均须不存在。发行打包脚本会比较当前 Steam 安装，并在临时目录试装和回滚，不会覆盖游戏目录。
 
 新增修订包含 100 处补译、宝藏岩石提示语序修正、54 处 Tick 术语修订、76 处「护符」旧称恢复、Deprived「无用之人」译名（5 个字段）、伤害百分比与详情说明、附加伤害类型名称漏译修复、菜单数字与额外等级显示修正，以及 29 项回归。补译规则、无需启动游戏的回归检查，以及基于官方 1.6.0 副本的逐对象校验见 [离线验证说明](OFFLINE_VALIDATION.md)，用词依据与语境修订见 [术语复查](TERMINOLOGY_REVIEW.md)。上述修订已纳入 1.6.1。维护和版本迁移见[交接文档](HANDOFF.md)。
+
+</details>
 
 <details>
 <summary>历史动态汉化版（BepInEx）及其维护说明</summary>
