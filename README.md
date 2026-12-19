@@ -2,13 +2,19 @@
 
 适用于 Steam 版《Tiny Rogues》的非官方简体中文汉化补丁，覆盖菜单、职业、物品、技能、特质、教程、动态状态和多数剧情文本。
 
-能工智人补充说明：纯由gpt生成，改进跟随个人游玩进度，源码构建版本应该是实时更新的，发行版等我想起来再说（）
+请先确认 Steam 分支。Alpha 使用游戏原生语言包，正式版使用内核补丁，两者不能混装。
+
+## Alpha 原生语言包
+
+[下载 Alpha 27520478 第 1 版](https://github.com/mugenexus/TinyRogues-zh-CN/releases/tag/alpha-27520478-r1) · [安装、合并和还原说明](ALPHA.md)
+
+独立版已翻译 6,401 个字段，部分效果和对白仍为英文。持有社区 R2 初版 ZIP 可在本地合并至 8,627 个字段。无需运行社区安装器。
 
 当前内核版：`1.6.1`
 
 ## 内核汉化
 
-- **源码和最新发行版均为离线内核汉化。** 不使用 BepInEx；旧动态版仅作为历史发行保留。
+- **正式版使用离线内核汉化。** 不使用 BepInEx；旧动态版仅作为历史发行保留。
 - 从 [最新发行版](https://github.com/mugenexus/TinyRogues-zh-CN/releases/latest) 下载 `TinyRogues_zh_CN_v1.6.1_kernel.zip`。退出游戏；若曾装动态版，请先卸载，确保游戏文件为匹配的原版。
 - 解压到独立目录，在该目录执行 `python .\install.py "<Steam 游戏目录>"`。恢复原版时执行 `python .\install.py "<Steam 游戏目录>" --rollback`。Windows 下需要 Python；版本或文件哈希不匹配时不要强行覆盖。
 
