@@ -1678,7 +1678,8 @@
     "Halberd": "戟",
     "Garden Fork": "草叉",
     "SMGs": "冲锋枪",
-    "Summoned": "召唤"
+    "Summoned": "召唤",
+    "Generic": "通用"
   },
   "Formatting": {
     "{0} to {1}": "{0} 至 {1}",
@@ -5220,7 +5221,10 @@
     "Rainbow Potion": "彩虹药水",
     "Red Potion": "红色药水",
     "Yellow Potion": "黄色药水",
-    "Evolve": "进化"
+    "Evolve": "进化",
+    "Consumables": "消耗品",
+    "Consumable Loot Table": "消耗品掉落表",
+    "Refill Flasks": "补充药瓶"
   },
   "EffectDescriptions": {
     "Create a Thunderous Cloud for {1} which inflicts [StatusEffect:Wet] to nearby [Enemy:Plural] and triggers [ThunderStrike:Plural] every {0}.": "生成持续 {1} 的雷云，将[StatusEffect:Wet]施加给附近的[Enemy:Plural]，并触发[ThunderStrike:Plural]，间隔为 {0}。",
@@ -5969,7 +5973,9 @@
     "Salvaging grants {0} instead of [Scraps:Plural] {2}.": "{2}，分解不再提供[Scraps:Plural]，改为提供{0}。",
     "Salvaging grants {0} instead of [Scraps:Plural] at {1}x value.": "分解不再提供[Scraps:Plural]，改为按{1}倍价值提供{0}。",
     "Salvaging grants {0} instead of [Scraps:Plural] at {1}x value {2}.": "{2}，分解不再提供[Scraps:Plural]，改为按{1}倍价值提供{0}。",
-    "{0} Effect of your Job": "你的副职效果{0}"
+    "{0} Effect of your Job": "你的副职效果{0}",
+    "Gain a Stat Bonus from {0} random [Potion:Singular]. <c=grey>(upsides only)</c>": "从 {0} 瓶随机[Potion:Singular]中获得属性加成。<c=grey>（仅保留增益）</c>",
+    "Gain a Stat Bonus from each of {0} random [Potion:Plural]. <c=grey>(upsides only)</c>": "从 {0} 瓶随机[Potion:Plural]中各自获得属性加成。<c=grey>（仅保留增益）</c>"
   },
   "InteractionAndPrompts": {
     "Craft": "制作",
@@ -6086,12 +6092,18 @@
     "Requires a [Key].\nContains\n{0}\n[Weapon:Plural] of [Rare] rarity or better.": "需要[Key]。\n内含\n{0} 把\n[Weapon:Plural]，品质至少为[Rare]。",
     "Requires a [Key].\nContains {0}\n[Weapon:Plural] that scale\nwith [Strength].": "需要[Key]。\n内含 {0} 把\n[Weapon:Plural]，受\n[Strength]加成。",
     "Requires a [Key].\nContains {0}\n[Weapon:Plural] that scale\nwith [Dexterity].": "需要[Key]。\n内含 {0} 把\n[Weapon:Plural]，受\n[Dexterity]加成。",
-    "Requires a [Key].\nContains {0}\n[Weapon:Plural] that scale\nwith [Intelligence].": "需要[Key]。\n内含 {0} 把\n[Weapon:Plural]，受\n[Intelligence]加成。"
+    "Requires a [Key].\nContains {0}\n[Weapon:Plural] that scale\nwith [Intelligence].": "需要[Key]。\n内含 {0} 把\n[Weapon:Plural]，受\n[Intelligence]加成。",
+    "Requires a [Bomb].\nGrants {0} [Reward:Singular].": "需要[Bomb]。\n获得 {0} 份[Reward:Singular]。",
+    "Requires a [Bomb].\nGrants {0} [Reward:Plural].": "需要[Bomb]。\n获得 {0} 份[Reward:Plural]。",
+    "Gain {0} random [Consumable:Singular].": "获得 {0} 个随机[Consumable:Singular]。",
+    "Gain {0} random [Consumable:Plural].": "获得 {0} 个随机[Consumable:Plural]。"
   },
   "Dialogue": {
     "Uhm... anyway.\nCould you run reset.exe\non your way out?": "呃……总之，\n走之前能帮我运行一下\nreset.exe 吗？",
     "Run reset.exe?": "运行 reset.exe 吗？",
     "You miss 100% of the shots\nyou don't take!": "不开枪的话，\n你就有 100% 的概率打不中！",
-    "Would you rather fight\n1 horse-sized duck or\n100 duck-sized horses?": "你宁愿对付\n1 只马那么大的鸭子，还是\n100 匹鸭子那么大的马？"
+    "Would you rather fight\n1 horse-sized duck or\n100 duck-sized horses?": "你宁愿对付\n1 只马那么大的鸭子，还是\n100 匹鸭子那么大的马？",
+    "One filling of inconspicuous\nmysterious health liquid!\nComing right up!": "一份平平无奇的\n神秘生命药液！\n马上就好！",
+    "I've refilled your [Flask:Plural]!\nMake good use of them!": "我已经帮你装满[Flask:Plural]啦！\n好好利用它们哦！"
   }
 }

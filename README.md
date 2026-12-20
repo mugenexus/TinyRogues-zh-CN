@@ -6,9 +6,9 @@
 
 ## Alpha 原生语言包（当前最新）
 
-[下载最新发行版（Alpha 27520478 R1）](https://github.com/mugenexus/TinyRogues-zh-CN/releases/latest) · [详细安装与还原说明](ALPHA.md)
+[下载最新发行版（Alpha 27540427 R1）](https://github.com/mugenexus/TinyRogues-zh-CN/releases/latest) · [详细安装与还原说明](ALPHA.md)
 
-发行包已直接打包整合版 `ChineseSimplified.json`（共 8,740 个字段，已补齐全部单复数效果模板并完成术语校阅润色，结合《小小肉鸽》简体中文社区汉化 R2），下载解压后直接复制到 `Tiny Rogues_Data\Content\Base\Languages` 与 `English.json` 并排即可，无需运行任何脚本或安装器。
+发行包已直接打包整合版 `ChineseSimplified.json`（共 8,750 个字段，适配 Steam Alpha Build 27540427，已补齐全部单复数效果模板并完成术语统一与中文可读性润色，结合《小小肉鸽》简体中文社区汉化 R2），下载解压后直接复制到 `Tiny Rogues_Data\Content\Base\Languages` 与 `English.json` 并排即可，无需运行任何脚本或安装器。
 
 <details>
 <summary>历史正式版内核汉化（v1.6.1）及其构建说明</summary>
