@@ -943,7 +943,15 @@
     "LOCK PICKED!": "撬锁成功！",
     "ATTUNED ALL EQUIPPED ITEMS!": "已调谐全部穿戴中的装备！",
     "TINK": "叮",
-    "MASTERY SYSTEM": "精通系统"
+    "MASTERY SYSTEM": "精通系统",
+    "Open Hints": "打开提示",
+    "Next Page": "下一页",
+    "Close Hints": "关闭提示",
+    "Always Show Aim Indicator": "始终显示瞄准指示器",
+    "A blue arc is displayed, visualizing your aim assist angle. A small arrow shows your aim direction. Toggle this setting if you want them to always show, and not just while you are actively aiming.": "显示蓝色弧线以标示辅助瞄准角度，并用小箭头指示瞄准方向。开启此选项后将始终显示，而不仅限于主动瞄准时。",
+    "Cannot swap bindings because\n{0} and {1} would conflict.": "无法交换按键绑定，因为\n{0} 与 {1} 会产生冲突。",
+    "Cannot swap bindings because\n{0} would become unbound.": "无法交换按键绑定，因为\n{0} 将变为未绑定状态。",
+    "Assign this control to {0}?\n{1} will be unbound.": "确定将此按键分配给 {0} 吗？\n{1} 将被解除绑定。"
   },
   "Keywords": {
     "Strength": "力量",
@@ -1689,7 +1697,8 @@
     "Consumed Total: {0}": "累计消耗：{0}",
     "{0}<c=808080>:</c> {1}/{2}": "{0}<c=808080>:</c> {1}/{2}",
     "{0}<c=808080>:</c> {1:0.00}s": "{0}<c=808080>:</c> {1:0.00}秒",
-    "Cursed {0}": "受诅咒的{0}"
+    "Cursed {0}": "受诅咒的{0}",
+    "({0} total, Immune)": "（合计 {0}，免疫）"
   },
   "Tooltips": {
     "Mastery Tree": "精通树",
@@ -5975,7 +5984,11 @@
     "Salvaging grants {0} instead of [Scraps:Plural] at {1}x value {2}.": "{2}，分解不再提供[Scraps:Plural]，改为按{1}倍价值提供{0}。",
     "{0} Effect of your Job": "你的副职效果{0}",
     "Gain a Stat Bonus from {0} random [Potion:Singular]. <c=grey>(upsides only)</c>": "从 {0} 瓶随机[Potion:Singular]中获得属性加成。<c=grey>（仅保留增益）</c>",
-    "Gain a Stat Bonus from each of {0} random [Potion:Plural]. <c=grey>(upsides only)</c>": "从 {0} 瓶随机[Potion:Plural]中各自获得属性加成。<c=grey>（仅保留增益）</c>"
+    "Gain a Stat Bonus from each of {0} random [Potion:Plural]. <c=grey>(upsides only)</c>": "从 {0} 瓶随机[Potion:Plural]中各自获得属性加成。<c=grey>（仅保留增益）</c>",
+    "This [Skill:Singular] now counts as a [TwoHanded] [Attack:Singular] instead of a [OneHanded] [Attack:Singular].": "此[Skill:Singular]不再视为[OneHanded][Attack:Singular]，改为视为[TwoHanded][Attack:Singular]。",
+    "Each successive hit on the same enemy is {0} as effective as the previous hit.": "对同一敌人的每次连续命中，其效果均为上一次命中的 {0}。",
+    "Kill {0} [Undead] [Enemy:Singular]": "击杀 {0} 名[Undead][Enemy:Singular]",
+    "Kill {0} [Undead] [Enemy:Plural]": "击杀 {0} 名[Undead][Enemy:Plural]"
   },
   "InteractionAndPrompts": {
     "Craft": "制作",
@@ -6038,7 +6051,11 @@
     "SELL": "出售",
     "NOT FOR SALE": "非卖品",
     "ASK FOR OFFER": "询价",
-    "SELECT SET ITEM": "选择套装物品"
+    "SELECT SET ITEM": "选择套装物品",
+    "Use": "使用",
+    "Buy and Equip": "购买并装备",
+    "Buy and Consume": "购买并使用",
+    "Unlock": "解锁"
   },
   "RichPresence": {
     "Editing Mastery Tree": "正在调整精通树",
