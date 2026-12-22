@@ -951,7 +951,8 @@
     "A blue arc is displayed, visualizing your aim assist angle. A small arrow shows your aim direction. Toggle this setting if you want them to always show, and not just while you are actively aiming.": "显示蓝色弧线以标示辅助瞄准角度，并用小箭头指示瞄准方向。开启此选项后将始终显示，而不仅限于主动瞄准时。",
     "Cannot swap bindings because\n{0} and {1} would conflict.": "无法交换按键绑定，因为\n{0} 与 {1} 会产生冲突。",
     "Cannot swap bindings because\n{0} would become unbound.": "无法交换按键绑定，因为\n{0} 将变为未绑定状态。",
-    "Assign this control to {0}?\n{1} will be unbound.": "确定将此按键分配给 {0} 吗？\n{1} 将被解除绑定。"
+    "Assign this control to {0}?\n{1} will be unbound.": "确定将此按键分配给 {0} 吗？\n{1} 将被解除绑定。",
+    "Evaded!": "闪避！"
   },
   "Keywords": {
     "Strength": "力量",
@@ -5988,7 +5989,22 @@
     "This [Skill:Singular] now counts as a [TwoHanded] [Attack:Singular] instead of a [OneHanded] [Attack:Singular].": "此[Skill:Singular]不再视为[OneHanded][Attack:Singular]，改为视为[TwoHanded][Attack:Singular]。",
     "Each successive hit on the same enemy is {0} as effective as the previous hit.": "对同一敌人的每次连续命中，其效果均为上一次命中的 {0}。",
     "Kill {0} [Undead] [Enemy:Singular]": "击杀 {0} 名[Undead][Enemy:Singular]",
-    "Kill {0} [Undead] [Enemy:Plural]": "击杀 {0} 名[Undead][Enemy:Plural]"
+    "Kill {0} [Undead] [Enemy:Plural]": "击杀 {0} 名[Undead][Enemy:Plural]",
+    "Start with +{0} {1}.": "开局自带 +{0} {1}。",
+    "[Dice] [Reward:Plural] grant {0} [Dice] of the type you have the fewest of.": "[Dice][Reward:Plural]会提供 {0} 颗你当前持有数量最少的[Dice]。",
+    "Gain {0} whenever a [HideoutMember:Singular] gains [Affection] or you buy something from a [Shop].": "每当[HideoutMember:Singular]提升[Affection]或你在[Shop]购买物品时，获得 {0}。",
+    "Salvaging and other effects that grant [Scraps:Singular] grant {0} [Scraps:Singular].": "分解及其他提供[Scraps:Singular]的效果改为提供 {0} [Scraps:Singular]。",
+    "On Kill {0} [IsElite:Singular]": "击杀 {0} 名[IsElite:Singular]时",
+    "On Kill {0} [IsElite:Plural]": "击杀 {0} 名[IsElite:Plural]时",
+    "Destroy {0} permanent [Obstacle:Singular]": "摧毁 {0} 个永久[Obstacle:Singular]",
+    "Destroy {0} permanent [Obstacle:Plural]": "摧毁 {0} 个永久[Obstacle:Plural]",
+    "[Floor:Singular] 1 always has a [Shop] that sells [Weapon:Plural] for [Gold].": "第 1 [Floor:Singular]必定会出现一家用[Gold]出售[Weapon:Plural]的[Shop]。",
+    "Whenever you buy something from a [Shop]": "每当你在[Shop]购买物品时",
+    "while there is an [Obstacle:Singular] in the [Room:Singular] with you": "与你同在的[Room:Singular]中存在[Obstacle:Singular]时",
+    "Dealing some [Damage] to one [EntityName:Enemy_Flowey] wakes them all up.": "对任意一只[EntityName:Enemy_Flowey]造成一定[Damage]会唤醒它们全部。",
+    "Wakes up after taking enough [Damage]. Careful, this is a dangerous foe!": "受到足够[Damage]后苏醒。小心，这是个危险的敌人！",
+    "Dealing some [Damage] to a [EntityName:Enemy_Pteroduck] angers it. Doing the same to a [EntityName:Obstacle_PteroduckNest] [Obstacle:Singular] angers them all.": "对[EntityName:Enemy_Pteroduck]造成一定[Damage]会激怒它；对[EntityName:Obstacle_PteroduckNest][Obstacle:Singular]造成一定伤害则会激怒它们全部。",
+    "[Trait:Singular] you have": "你拥有的每个[Trait:Singular]"
   },
   "InteractionAndPrompts": {
     "Craft": "制作",
@@ -6113,7 +6129,10 @@
     "Requires a [Bomb].\nGrants {0} [Reward:Singular].": "需要[Bomb]。\n获得 {0} 份[Reward:Singular]。",
     "Requires a [Bomb].\nGrants {0} [Reward:Plural].": "需要[Bomb]。\n获得 {0} 份[Reward:Plural]。",
     "Gain {0} random [Consumable:Singular].": "获得 {0} 个随机[Consumable:Singular]。",
-    "Gain {0} random [Consumable:Plural].": "获得 {0} 个随机[Consumable:Plural]。"
+    "Gain {0} random [Consumable:Plural].": "获得 {0} 个随机[Consumable:Plural]。",
+    "Buy Items\nfor [Gold].": "用[Gold]\n购买物品。",
+    "Buy Items\nfor [Souls:Plural].": "用[Souls:Plural]\n购买物品。",
+    "Buy Items\nfor [Scraps:Plural].": "用[Scraps:Plural]\n购买物品。"
   },
   "Dialogue": {
     "Uhm... anyway.\nCould you run reset.exe\non your way out?": "呃……总之，\n走之前能帮我运行一下\nreset.exe 吗？",

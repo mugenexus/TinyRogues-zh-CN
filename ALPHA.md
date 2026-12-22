@@ -1,16 +1,16 @@
-# Tiny Rogues 简体中文 Alpha 27557577 R1
+# Tiny Rogues 简体中文 Alpha 27582116 R1
 
-仅适用于 Steam Alpha 构建 27557577，不适用于正式版。请下载发行附件 `TinyRogues_zh_CN_alpha_27557577_r1.zip`，解压后按以下步骤直接安装。
+仅适用于 Steam Alpha 构建 27582116，不适用于正式版。请下载发行附件 `TinyRogues_zh_CN_alpha_27582116_r1.zip`，解压后按以下步骤直接安装。
 
-本发行包已直接打包整合版 `ChineseSimplified.json`（共翻译 8,768 个字段），无需再手动运行脚本合并。
+本发行包已直接打包整合版 `ChineseSimplified.json`（共翻译 8,784 个字段），无需再手动运行脚本合并。
 
 ## 更新内容
 
-- **适配 Steam Alpha Build 27557577（新增 18 条文本）**：
-  - 交互提示：`购买并使用`、`购买并装备`、`打开`、`解锁`、`使用`。
-  - UI 与设置：提示框翻页按钮（`打开提示 / 关闭提示 / 下一页`）、新增设置项「始终显示瞄准指示器」及说明、按键绑定冲突与解绑确认提示。
-  - 效果与格式：投斧「改为视为双手攻击」、月牙连续命中衰减提示、击杀亡灵敌人计数、免疫总计格式。
-- **术语微调与联动统一**：`Point Blank` → **零点射击**、`Mind Over Matter` → **心胜于物**、`Parry` → **弹反**、`Hide In Bush` → **藏身草丛**、`Lightning Shock` → **感电冲击**、`Focus Sash` → **气势披带**、`Mark` → **印记**、`PlayerPoisoned` → **中毒**、`Gas Explosion` → **毒气爆炸**。
+- **适配 Steam Alpha Build 27582116（新增 17 条、改写 2 条、移除 1 条）**：
+  - 新增商店门牌说明（金币/废料/灵魂购买物品）及 `闪避！` 飘字提示。
+  - 补译精通开局货币、第 1 层必出金币武器商店、万事通骰子奖励、拆解废料加成、商店购买/好感触发、房间障碍物条件、击杀精英与摧毁永久障碍物收获条件，以及被劫掠的宝箱怪检视说明。
+  - 同步更新 `Flowey` 与 `Pteroduck` 的新检视说明与标签结构，移除旧键 `LockpickingInstructions`。
+- **术语联动与润色（含前序微调）**：`Parry` → **弹反**、`Hide In Bush` → **藏身草丛**、`Lightning Shock` → **感电冲击**、`Focus Sash` → **气势披带**、`Mark` → **印记**、`PlayerPoisoned` → **中毒**、`Gas Explosion` → **毒气爆炸**。
 
 ## 安装步骤
 
