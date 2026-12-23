@@ -1,16 +1,15 @@
-# Tiny Rogues 简体中文 Alpha 27582116 R1
+# Tiny Rogues 简体中文 Alpha 27606871 R1
 
-仅适用于 Steam Alpha 构建 27582116，不适用于正式版。请下载发行附件 `TinyRogues_zh_CN_alpha_27582116_r1.zip`，解压后按以下步骤直接安装。
+仅适用于 Steam Alpha 构建 27606871，不适用于正式版。请下载发行附件 `TinyRogues_zh_CN_alpha_27606871_r1.zip`，解压后按以下步骤直接安装。
 
-本发行包已直接打包整合版 `ChineseSimplified.json`（共翻译 8,784 个字段），无需再手动运行脚本合并。
+本发行包已直接打包整合版 `ChineseSimplified.json`（共翻译 8,804 个字段），无需再手动运行脚本合并。
 
 ## 更新内容
 
-- **适配 Steam Alpha Build 27582116（新增 17 条、改写 2 条、移除 1 条）**：
-  - 新增商店门牌说明（金币/废料/灵魂购买物品）及 `闪避！` 飘字提示。
-  - 补译精通开局货币、第 1 层必出金币武器商店、万事通骰子奖励、拆解废料加成、商店购买/好感触发、房间障碍物条件、击杀精英与摧毁永久障碍物收获条件，以及被劫掠的宝箱怪检视说明。
-  - 同步更新 `Flowey` 与 `Pteroduck` 的新检视说明与标签结构，移除旧键 `LockpickingInstructions`。
-- **术语联动与润色（含前序微调）**：`Parry` → **弹反**、`Hide In Bush` → **藏身草丛**、`Lightning Shock` → **感电冲击**、`Focus Sash` → **气势披带**、`Mark` → **印记**、`PlayerPoisoned` → **中毒**、`Gas Explosion` → **毒气爆炸**。
+- **适配 Steam Alpha Build 27606871（新增 24 键 / 23 条文本，移除 3 个旧键）**：
+  - 新增伙伴首领奖励（`CompanionReward` / `CompanionBossReward`）与 4 个状态名：**全身而退**（`Clean Getaway`）、**补偿**（`Compensation`）、**涌流**（`Flux`）、**疾步**（`Stride`）。
+  - 补译 16 条新效果说明：异常积累量、近距离攻击加成、光环属性加成、集束爆炸全额伤害提示、通关楼层层数减半提示、战斗中移动格数触发、荆棘施加层数、结算频率作用于/转化为魔法攻速与蓄力速度、手镯收藏特质、徒手与技能必定连击、攻击粉碎一击概率等。
+  - 移除已废弃的 3 个旧键。
 
 ## 安装步骤
 

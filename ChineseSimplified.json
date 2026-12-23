@@ -8,6 +8,10 @@
     "BodyArmorBossReward": "任选其一\n共 {0} 项\n[BodyArmor:Plural]",
     "BootsBossReward": "任选其一\n共 {0} 项\n[Boots:Plural]",
     "CharmBossReward": "任选其一\n共 {0} 项\n[Charm:Plural]",
+    "CompanionBossReward": {
+      "singular": "选择 {0} 件\n[Companion:Singular]\n召唤物品。",
+      "plural": "从 {0} 件中任选 1 件\n[Companion:Singular]\n召唤物品。"
+    },
     "GlovesBossReward": "任选其一\n共 {0} 项\n[Gloves:Plural]",
     "HelmetBossReward": "任选其一\n共 {0} 项\n[Helmet:Plural]",
     "OffhandBossReward": "任选其一\n共 {0} 项\n[OffhandItem:Plural]",
@@ -812,6 +816,7 @@
     "YourAttacksDealGuaranteedLuckyHits": "你的[Attack:Plural]必定造成[LuckyHit:Plural]。",
     "YourAttacksInflictStatusEffectAtCloseRange": "你的[Attack:Plural]在[CloseRangeAttack]施加{0} {1}。",
     "YourAttacksGainComboHitChance": "你的[Attack:Plural]获得{0}[ComboHitChance]",
+    "YourAttacksGainCrushingHitChance": "你的[Attack:Plural]获得{0}[CrushingHitChance]",
     "ExplosionsDealGuaranteedTacticalHits": "你的[Explosion:Plural]必定造成[TacticalHit:Plural]。",
     "RepeatedMeleeAttacksRepeatMore": "你的重复[Melee][Attack:Plural]重复{0}次",
     "RepeatedRangedAttacksRepeatMore": "你的重复[Ranged][Attack:Plural]重复{0}次",
@@ -1045,6 +1050,7 @@
     "BurningAuraTraitGrantAura": "获得一个{0}，提供{1}。",
     "ChillingAuraTraitGrantAura": "获得一个{0}，提供{1}。",
     "PoisonousAuraTraitGrantAura": "获得一个{0}，提供{1}。",
+    "AilmentBuildupStat": "{0}[Ailment:Singular]积累量",
     "RadiantAuraTraitGrantAura": "获得一个{0}，提供{1}。",
     "GrantEffect": "获得{0}。",
     "PermanentlyFind": "永久获得{0}。",
@@ -1099,6 +1105,7 @@
     "IntimidateEffect": "[StatusEffect:Intimidate]效果{0}",
     "EnchantmentEffect": "[Enchantment:Plural]效果{0}",
     "AuraEffect": "[Aura:Plural]效果{0}",
+    "AuraStatGain": "[Aura:Plural]提供的属性{0}",
     "PreviousTraitEffect": "前一项[Trait:Singular]的效果{0}",
     "NextTraitEffect": "后一项[Trait:Singular]的效果{0}",
     "StrengthTraitEffect": "[Strength][Trait:Plural]效果{0}",
@@ -1312,6 +1319,7 @@
     "AccessoriesInGlovesSlot": "你可以在[Gloves]栏位装备[Accessory:Plural]。",
     "LightningTriggerActionRepeater": "造成[Lightning][Damage]的触发效果会在延迟{0}秒后重复一次。",
     "TrinketCollectorEquipmentRules": "你的[Accessory:Singular]栏位被禁用，但可在[Charm:Singular]栏位装备[Accessory:Plural]。",
+    "TrinketCollectorBracelets": "获得此[Trait:Singular]时，获得[Item:ObsidianBracelet]、[Item:QuartzBracelet]和[Item:BambooBracelet]各一件。",
     "BootsInCharmSlots": "你可以在[Charm:Singular]栏位装备[Boots:Plural]。",
     "LocalEqualizedStatusEffectInfliction": "施加{0}和{1}，两者均取原本施加量中较高的数值。",
     "StatusEffectLinkSingleStack": "每当施加{0}，同时施加{1}。",
@@ -1697,6 +1705,7 @@
     "HintStatusEffectExpireOnStun": "[Enemy]被眩晕时失去所有层数。",
     "HintStatusEffectLostOnHurt": "受到[Damage]时失去。",
     "HintStatusEffectLoseHalfOnHurt": "受到[Damage]时失去一半层数。",
+    "HintStatusEffectLoseHalfOnFloorCompletion": "完成当前[Floor:Singular]后，失去一半层数。",
     "HintStatusEffectLoseStackOnHurt": "受到[Damage]时失去{0}层。",
     "SpawnsWithChance": "有{0}几率生成{1}。",
     "SpawnPickupWithChance": {
@@ -1852,7 +1861,6 @@
     "OnEnteredBossRoom": "进入[Boss][Room:Singular]时",
     "OnRoomCompletedThreshold": "完成{0}个房间",
     "OnFloorCompleted": "完成楼层时",
-    "AnHonestDayOfWorkWorldText": "辛勤劳动的一天！",
     "OnFloorExit": "离开楼层时",
     "OnRoomExit": "离开房间时",
     "OnBomb": "使用炸弹时",
@@ -1915,6 +1923,10 @@
       "Singular": "每移动 {0} 格",
       "Plural": "每移动 {0} 格"
     },
+    "PerTilesMovedInCombat": {
+      "Singular": "战斗中每移动 {0} 格",
+      "Plural": "战斗中每移动 {0} 格"
+    },
     "DealDirectDamage": "造成{0}[Damage]。",
     "DealDirectDamagePerStack": "每层造成{0}[Damage]。",
     "SpawnPlayerAilmentKnifeBullet": "生成一枚飞向你的[Enemy]飞刀弹。",
@@ -1947,6 +1959,7 @@
     "GainStatusEffect": "获得{0}。",
     "GainStatusEffectInfinitive": "获得{0}。",
     "GainStatusEffectToMaximum": "获得{0}至最大层数。",
+    "GainStatusEffectForDuration": "获得{0}，持续{1}。",
     "GainStatusEffectStatsForDuration": "获得{5}和{6}，持续{1}。",
     "GrantPoisonImmunityForDuration": "使你免受[Poison]影响，持续{1}。",
     "GainStatusEffectPerExpiredStack": "每层结束时获得{8}{0}。",
@@ -2086,7 +2099,7 @@
     "ConsumeStatusEffectAll": "消耗所有层数的{0}。",
     "ConsumeAllStacks": "消耗所有层数。",
     "ThornsInflictStatusEffect": "你的[Thorns]对附近敌人施加{1}。",
-    "ThornsInflictStatusEffectPer": "你的[Thorns]每{2}施加{3}{1}。",
+    "ThornsInflictStacks": "你的[Thorns]会施加 {0} {1}。",
     "LoseStatusEffectAll": "失去所有层数的{0}。",
     "RemoveStatusEffectAll": "移除所有层数的{0}。",
     "RemoveStatusEffectAllOnYou": "移除自身所有层数的{0}。",
@@ -2382,6 +2395,7 @@
     "PrecisionEnemiesHaveWeakspotSpeedWithCondition": "[StandingStill]时，[Enemy:Plural]具有{0}。",
     "WeakspotDamageStat": "{0} [WeakspotDamage]",
     "AttacksGainStatAtFarRange": "你的[FarRangeAttack:Plural]获得{0}。",
+    "AttacksGainStatAtCloseRange": "你的[CloseRangeAttack:Plural]获得{0}。",
     "MovementSpeedKeyword": "[MovementSpeed]",
     "RangeKeyword": "[Range]",
     "StunBuildupKeyword": "[StunBuildUp]",
@@ -2394,7 +2408,9 @@
     "Level": "[Level]",
     "Rage": "你拥有的每层[StatusEffect:Rage]",
     "Overheat": "你拥有的每层[StatusEffect:Overheat]",
-    "SkillsDealGuaranteedComboHits": "你的[Skill]必定造成[ComboHit:Plural]。",
+    "UnarmedAttacksAndSkillDealGuaranteedComboHits": "你的[Unarmed][Attack:Plural]和[Skill]必定打出[ComboHit:Plural]。",
+    "TickSpeedAppliesToMagicAttackAndChargeSpeed": "{1}的修正也会作用于你的[Magic][Attack:Plural]的[AttackSpeed]和[ChargeSpeed]。\n{2}",
+    "TickSpeedConversionToMagicAttackAndChargeSpeed": "你的[Magic][Attack:Plural]获得等同于你{1}修正值 {8} 的[AttackSpeed]和[ChargeSpeed]。\n{2}",
     "RepeatedAttacksDealGuaranteedComboHits": "你重复的[Attack:Plural]必定造成[ComboHit:Plural]。",
     "FullStaminaContainer": "你拥有的每个充满的[StaminaContainer:Singular]",
     "ConditionWhileWieldingMagicWeapon": "持用[Magic][Weapon:Singular]时",
@@ -2407,6 +2423,9 @@
     "GuaranteedRecklessHitsAgainstWeakspots": "命中[Weakspot:Plural]时必定造成[RecklessHit:Plural]。",
     "OnAttackHit": "[Attack]命中时",
     "OnMeleeAttackHit": "[Melee][Attack]命中时",
+    "OnExplosion": "每当你引发[Explosion:Singular]时",
+    "TriggerClusterExplosion": "触发一次{0}。",
+    "GrenadierClusterHint": "这些[Explosion:Plural]可对同一[Enemy:Singular]造成全额[Damage]。",
     "OnCrushingHit": "造成[CrushingHit]时",
     "OnSalvageMagicWeapon": "分解[Magic][Weapon:Singular]时",
     "InflictStatusEffectToNearbyEnemies": {
@@ -6538,6 +6557,10 @@
       "default": "符咒",
       "color": "TreasureYellow"
     },
+    "CompanionReward": {
+      "default": "伙伴",
+      "color": "TreasureYellow"
+    },
     "GlovesReward": {
       "default": "手套",
       "color": "TreasureYellow"
@@ -9110,6 +9133,10 @@
     "StatusEffect_SugarRush": "糖分冲击",
     "StatusEffect_Wrath": "愤怒",
     "StatusEffect_Composure": "沉着",
+    "StatusEffect_Compensation": "补偿",
+    "StatusEffect_Flux": "涌流",
+    "StatusEffect_Stride": "疾步",
+    "StatusEffect_CleanGetaway": "全身而退",
     "StatusEffect_ChronoShift": "时空转移",
     "StatusEffect_ManaElixir": "法力灵药",
     "StatusEffect_GreenBlossom": "绿花草",

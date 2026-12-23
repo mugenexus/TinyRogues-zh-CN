@@ -2575,7 +2575,7 @@
     "Chaos Radiant Beam": "混沌光耀射线",
     "Chaos Shadow Barrage": "混沌暗影弹幕",
     "Chaos Toad Rain": "混沌蟾蜍雨",
-    "Flux": "变动",
+    "Flux": "涌流",
     "Equilibrium": "均衡",
     "Pressure": "压力",
     "Vacuum": "真空",
@@ -5234,7 +5234,11 @@
     "Evolve": "进化",
     "Consumables": "消耗品",
     "Consumable Loot Table": "消耗品掉落表",
-    "Refill Flasks": "补充药瓶"
+    "Refill Flasks": "补充药瓶",
+    "Companion": "伙伴",
+    "Compensation": "补偿",
+    "Stride": "疾步",
+    "Clean Getaway": "全身而退"
   },
   "EffectDescriptions": {
     "Create a Thunderous Cloud for {1} which inflicts [StatusEffect:Wet] to nearby [Enemy:Plural] and triggers [ThunderStrike:Plural] every {0}.": "生成持续 {1} 的雷云，将[StatusEffect:Wet]施加给附近的[Enemy:Plural]，并触发[ThunderStrike:Plural]，间隔为 {0}。",
@@ -6004,7 +6008,23 @@
     "Dealing some [Damage] to one [EntityName:Enemy_Flowey] wakes them all up.": "对任意一只[EntityName:Enemy_Flowey]造成一定[Damage]会唤醒它们全部。",
     "Wakes up after taking enough [Damage]. Careful, this is a dangerous foe!": "受到足够[Damage]后苏醒。小心，这是个危险的敌人！",
     "Dealing some [Damage] to a [EntityName:Enemy_Pteroduck] angers it. Doing the same to a [EntityName:Obstacle_PteroduckNest] [Obstacle:Singular] angers them all.": "对[EntityName:Enemy_Pteroduck]造成一定[Damage]会激怒它；对[EntityName:Obstacle_PteroduckNest][Obstacle:Singular]造成一定伤害则会激怒它们全部。",
-    "[Trait:Singular] you have": "你拥有的每个[Trait:Singular]"
+    "[Trait:Singular] you have": "你拥有的每个[Trait:Singular]",
+    "Your [Attack:Plural] gain {0} [CrushingHitChance]": "你的[Attack:Plural]获得{0}[CrushingHitChance]",
+    "{0} [Ailment:Singular] Buildup": "{0}[Ailment:Singular]积累量",
+    "{0} Stats from [Aura:Plural]": "[Aura:Plural]提供的属性{0}",
+    "Upon acquiring this [Trait:Singular], gain an [Item:ObsidianBracelet], a [Item:QuartzBracelet] and a [Item:BambooBracelet].": "获得此[Trait:Singular]时，获得[Item:ObsidianBracelet]、[Item:QuartzBracelet]和[Item:BambooBracelet]各一件。",
+    "When you complete a [Floor:Singular], lose half your stacks.": "完成当前[Floor:Singular]后，失去一半层数。",
+    "Every {0} Tile moved in Combat": "战斗中每移动 {0} 格",
+    "Every {0} Tiles moved in Combat": "战斗中每移动 {0} 格",
+    "Gain {0} for {1}.": "获得{0}，持续{1}。",
+    "Your [Thorns] inflict {0} {1}.": "你的[Thorns]会施加 {0} {1}。",
+    "Your [CloseRangeAttack:Plural] gain {0}.": "你的[CloseRangeAttack:Plural]获得{0}。",
+    "Your [Unarmed] [Attack:Plural] and your [Skill] deal guaranteed [ComboHit:Plural].": "你的[Unarmed][Attack:Plural]和[Skill]必定打出[ComboHit:Plural]。",
+    "Modifiers to {1} also apply to the [AttackSpeed] and [ChargeSpeed] of your [Magic] [Attack:Plural].\n{2}": "{1}的修正也会作用于你的[Magic][Attack:Plural]的[AttackSpeed]和[ChargeSpeed]。\n{2}",
+    "Your [Magic] [Attack:Plural] gain [AttackSpeed] and [ChargeSpeed] equal to {8} of your Modifier to {1}.\n{2}": "你的[Magic][Attack:Plural]获得等同于你{1}修正值 {8} 的[AttackSpeed]和[ChargeSpeed]。\n{2}",
+    "Whenever you create an [Explosion:Singular]": "每当你引发[Explosion:Singular]时",
+    "Trigger a {0}.": "触发一次{0}。",
+    "The [Explosion:Plural] can hit the same [Enemy:Singular] for full [Damage].": "这些[Explosion:Plural]可对同一[Enemy:Singular]造成全额[Damage]。"
   },
   "InteractionAndPrompts": {
     "Craft": "制作",
@@ -6132,7 +6152,9 @@
     "Gain {0} random [Consumable:Plural].": "获得 {0} 个随机[Consumable:Plural]。",
     "Buy Items\nfor [Gold].": "用[Gold]\n购买物品。",
     "Buy Items\nfor [Souls:Plural].": "用[Souls:Plural]\n购买物品。",
-    "Buy Items\nfor [Scraps:Plural].": "用[Scraps:Plural]\n购买物品。"
+    "Buy Items\nfor [Scraps:Plural].": "用[Scraps:Plural]\n购买物品。",
+    "Pick\n{0} [Companion:Singular]\nSummon Item.": "选择 {0} 件\n[Companion:Singular]\n召唤物品。",
+    "Pick\n1 of {0}\n[Companion:Singular]\nSummon Items.": "从 {0} 件中任选 1 件\n[Companion:Singular]\n召唤物品。"
   },
   "Dialogue": {
     "Uhm... anyway.\nCould you run reset.exe\non your way out?": "呃……总之，\n走之前能帮我运行一下\nreset.exe 吗？",
