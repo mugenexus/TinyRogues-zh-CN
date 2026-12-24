@@ -757,9 +757,9 @@
     "GainPride": "获得一层{0}，每层提供{2}[Damage]。受到[Damage]时失去一半层数。",
     "LoseStatusEffectFraction": "失去{1}比例的{0}层数。",
     "AddItemToStash": "将{0}{1}放入藏身处仓库。",
-    "StatWithCondition": "{0} {5}",
+    "StatWithCondition": "{5}，{0}",
     "StatSentence": "{0}.",
-    "StatSentenceWithCondition": "{0} {5}.",
+    "StatSentenceWithCondition": "{5}，{0}。",
     "CountAsHaving": "视为拥有{0}。",
     "CountAsHavingConsumed": "视为已消耗{0}。",
     "CountAsWielding": "视为手持{0}。",
@@ -811,7 +811,7 @@
     "ConsumeCurrencyForGrantedEffect": "消耗你的{2}，每消耗{0} {2}，获得{1}。",
     "LocalStat": "{0}.",
     "LocalStatPerManaSpent": "每消耗一点[Mana]，获得{0}。",
-    "LocalStatWithCondition": "{0} {5}.",
+    "LocalStatWithCondition": "{5}，{0}。",
     "LocalEqualToYourModifier": "获得相当于你的{1}修正值的{4}。\n{2}",
     "LocalEqualToYourModifierWithCondition": "{5}，获得等同于你{1}修正值的{4}。\n{2}",
     "ModifiersAlsoApplyToThisWeapon": "{1}的修正也会作用于此[Weapon:Singular]的{4}。\n{2}",
@@ -874,7 +874,7 @@
     "GainPerUpTo": "每{1}，获得{0}，最多{10}。{2}",
     "GainPerWithCondition": "{5}，每{1}，获得{0}。{2}",
     "DealPer": "每{1}，造成{0}。{2}",
-    "GainForEach": "每个{1}使你获得{0}。{2}",
+    "GainForEach": "每{1}，获得{0}。{2}",
     "GainPerNoWrapCurrent": "每{1}，获得{0}。{2}",
     "GainPerNoCurrent": "每{1}，获得{0}。",
     "CrushingHitsGainDefensePenetrationPerStunBuildup": "你的[CrushingHit:Plural]每具有一点[StunBuildUp]，获得{0}[DefensePenetration]。",
@@ -1460,7 +1460,7 @@
       "Plural": "武器特性："
     },
     "WeaponQuirkStatPerEquipped": "每装备一件{1}，{0}",
-    "WeaponQuirkStatPerEquippedWithCondition": "每装备一件{1}{5}，{0}",
+    "WeaponQuirkStatPerEquippedWithCondition": "{5}，每装备 1 件{1}，{0}",
     "RodChainCount": "{0} [Chains]",
     "EquipmentRuleHintHeader": "{0}装备规则",
     "BoomerangWeaponQuirkHint": "[Boomerang:Singular]弹体会拾取[Pickup:Plural]和[Powerup:Plural]。",
@@ -2218,8 +2218,8 @@
     "MisplacedItem": "装备在非预期[EquipmentSlot:Singular]的物品",
     "CompanionCapacityKeyword": "[CompanionCapacity]",
     "PointsOfStatYouHave": {
-      "singular": "你拥有的每点{1}",
-      "plural": "你拥有的每{0}点{1}"
+      "singular": "拥有 1 点{1}",
+      "plural": "拥有 {0} 点{1}"
     },
     "PointOfCompanionCapacity": "拥有 1 点[CompanionCapacity]",
     "PointOfStrength": "拥有 1 点[Strength]",
@@ -2227,7 +2227,7 @@
     "PointOfIntelligence": "拥有 1 点[Intelligence]",
     "PointOfLuck": "拥有 1 点[Luck]",
     "PointOfCurse": "拥有 1 点[Curse]",
-    "DiceUsedTotal": "累计使用的每个[Dice]",
+    "DiceUsedTotal": "累计使用 1 颗[Dice]",
     "CurseYouHave": "你拥有的[Curse]",
     "PointOfArmor": "拥有 1 点[Armor]",
     "PointOfEvasion": "拥有 1 点[Evasion]",
@@ -2241,13 +2241,13 @@
     "TriggerDamageSource": "拥有 1 种[Trigger][Damage]来源",
     "PointOfEquipLoadCapacity": "拥有 1 点[EquipLoadCapacity]",
     "EquipLoadOnYou": {
-      "singular": "你当前每点[EquipLoad]",
-      "plural": "你当前每{0}点[EquipLoad]"
+      "singular": "当前 1 点[EquipLoad]",
+      "plural": "当前 {0} 点[EquipLoad]"
     },
     "UnusedEquipLoadCapacityAbove": "高于 {2} 的 1 点闲置[EquipLoadCapacity]",
     "UnusedEquipLoadCapacity": {
-      "singular": "每点未使用的[EquipLoadCapacity]",
-      "plural": "每{0}点未使用的[EquipLoadCapacity]"
+      "singular": "1 点未使用的[EquipLoadCapacity]",
+      "plural": "{0} 点未使用的[EquipLoadCapacity]"
     },
     "PointOfLooting": "拥有 1 点[Looting]",
     "TraitYouHave": "拥有 1 个[Trait:Singular]",
@@ -2260,61 +2260,61 @@
     "HeartOrGlassHeartContainer": "拥有 1 个[HeartContainer:Singular]或[GlassHeartContainer:Singular]",
     "GlassHeart": "拥有 1 颗[GlassHeart:Singular]",
     "StaminaContainer": "拥有 1 个[StaminaContainer:Singular]",
-    "InvincibilityAfterDashSeconds": "每{0}[Second:Plural]的[InvincibilityAfterDash]",
+    "InvincibilityAfterDashSeconds": "{0}[Second:Plural]的[InvincibilityAfterDash]",
     "ManaContainer": "拥有 1 个[ManaContainer:Singular]",
     "FullManaContainer": "拥有 1 个[FullManaContainer:Singular]",
     "ManaYouHave": "你拥有的[Mana]",
     "EmptyManaContainer": "拥有 1 个[EmptyManaContainer:Singular]",
     "EmptyHeartContainer": "拥有 1 个[EmptyHeartContainer:Singular]",
-    "SecondInBossCombat": "与[IsBoss:Singular]战斗的每[Second:Singular]",
+    "SecondInBossCombat": "与[IsBoss:Singular]战斗 1 [Second:Singular]",
     "PeriodicGrantInterval": {
       "singular": "[Second:Singular]",
       "plural": "{0} [Second:Plural]"
     },
     "GainUnyielding": "战斗中每{10}获得一层{0}，每层提供{5}。",
-    "PotionConsumed": "你饮用的每瓶[Potion:Singular]",
+    "PotionConsumed": "饮用 1 瓶[Potion:Singular]",
     "EnemyKilled": {
-      "singular": "你击杀的每个[Enemy:Singular]",
-      "plural": "你击杀的每{0}个[Enemy:Plural]"
+      "singular": "击杀 1 名[Enemy:Singular]",
+      "plural": "击杀 {0} 名[Enemy:Plural]"
     },
     "EnemyKilledInThatRoom": {
-      "singular": "在该[Room]内击杀的每个[Enemy:Singular]",
-      "plural": "在该[Room]内击杀的每{0}个[Enemy:Plural]"
+      "singular": "在该[Room]内击杀 1 名[Enemy:Singular]",
+      "plural": "在该[Room]内击杀 {0} 名[Enemy:Plural]"
     },
     "EnemiesKilledInThatFloor": "在该[Floor]内击杀 {0} 名[Enemy:Plural]",
-    "SalvagedMeleeWeapon": "每件已分解的[Melee][Weapon:Singular]",
-    "SalvagedRangedWeapon": "每件已分解的[Ranged][Weapon:Singular]",
-    "SalvagedMagicWeapon": "每件已分解的[Magic][Weapon:Singular]",
-    "FishEnemyKilled": "你击杀的每个[IsFish:Singular]",
+    "SalvagedMeleeWeapon": "分解 1 件[Melee][Weapon:Singular]",
+    "SalvagedRangedWeapon": "分解 1 件[Ranged][Weapon:Singular]",
+    "SalvagedMagicWeapon": "分解 1 件[Magic][Weapon:Singular]",
+    "FishEnemyKilled": "击杀 1 条[IsFish:Singular]",
     "ReviveResource": "拥有 1 次[Revive:Singular]",
     "Scraps": {
-      "singular": "你拥有的每个[Scraps:Singular]",
-      "plural": "你拥有的每{0}个[Scraps:Plural]"
+      "singular": "拥有 1 份[Scraps:Singular]",
+      "plural": "拥有 {0} 份[Scraps:Plural]"
     },
-    "EquippedCharm": "每件已装备的[Charm:Singular]",
-    "EquippedCommonItem": "每件已装备的[Common]物品",
-    "EquippedDagger": "每件已装备的[Dagger:Singular]",
-    "EquippedMace": "每件已装备的[Mace:Singular]",
-    "EquippedSword": "每件已装备的[Sword:Singular]",
-    "UncompletedSetEquipped": "每种已装备但未集齐的[Set]",
+    "EquippedCharm": "装备 1 件[Charm:Singular]",
+    "EquippedCommonItem": "装备 1 件[Common]物品",
+    "EquippedDagger": "装备 1 把[Dagger:Singular]",
+    "EquippedMace": "装备 1 把[Mace:Singular]",
+    "EquippedSword": "装备 1 把[Sword:Singular]",
+    "UncompletedSetEquipped": "装备 1 套未集齐的[Set]",
     "AilmentOnEnemy": "[Enemy:Singular]身上的 1 种[Ailment:Singular]",
-    "EnemyInRoom": "房间内的每个[Enemy:Singular]",
-    "AbsorbedCurseCount": "每点已吸收的[Curse]",
+    "EnemyInRoom": "房间内有 1 名[Enemy:Singular]",
+    "AbsorbedCurseCount": "吸收 1 点[Curse]",
     "PointsOfThornsDamage": {
-      "singular": "你拥有的每点[Thorns][Damage]",
-      "plural": "你拥有的每{0}点[Thorns][Damage]"
+      "singular": "拥有 1 点[Thorns][Damage]",
+      "plural": "拥有 {0} 点[Thorns][Damage]"
     },
     "StacksOfAilmentsOnEnemy": {
-      "singular": "[Enemy:Singular]身上任意[Ailment:Singular]的每层",
-      "plural": "[Enemy:Singular]身上任意[Ailment:Singular]的每{0}层"
+      "singular": "[Enemy:Singular]身上有 1 层任意[Ailment:Singular]",
+      "plural": "[Enemy:Singular]身上有 {0} 层任意[Ailment:Singular]"
     },
     "StacksOfStatusEffectOnEnemy": {
-      "singular": "[Enemy:Singular]身上的每层{1}",
-      "plural": "[Enemy:Singular]身上的每{0}层{1}"
+      "singular": "[Enemy:Singular]身上有 1 层{1}",
+      "plural": "[Enemy:Singular]身上有 {0} 层{1}"
     },
     "StacksOfStatusEffect": {
-      "singular": "每层{1}",
-      "plural": "每{0}层{1}"
+      "singular": "1 层{1}",
+      "plural": "{0} 层{1}"
     },
     "UpgradeLevel": "[UpgradeLevel]",
     "Aura": "拥有 1 个[Aura:Singular]",
@@ -2325,15 +2325,15 @@
     "Tipsiness": "拥有 1 层[StatusEffect:Tipsiness]",
     "Bola": "拥有 1 层[StatusEffect:Bola]",
     "Souls": {
-      "singular": "你拥有的每个[Souls:Singular]",
-      "plural": "你拥有的每{0}个[Souls:Plural]"
+      "singular": "拥有 1 份[Souls:Singular]",
+      "plural": "拥有 {0} 份[Souls:Plural]"
     },
     "Gold": {
-      "singular": "你拥有的每枚[Gold]",
-      "plural": "你拥有的每{0}枚[Gold]"
+      "singular": "拥有 1 枚[Gold]",
+      "plural": "拥有 {0} 枚[Gold]"
     },
     "PointsOfArmor": "拥有 {0} 点[Armor]",
-    "EquippedLegendaryItem": "每件已装备的[Legendary]物品",
+    "EquippedLegendaryItem": "装备 1 件[Legendary]物品",
     "Balloon": "气球",
     "UnaffectedByCurse": "你不受[Curse]影响。",
     "CursedDoorsCurseAllChoices": "一扇[Door]被[Cursed]时，房间内其他[Door:Plural]也会被[Cursed]。",
@@ -2436,7 +2436,7 @@
     "StrengthAndDexterityTraitCountsEqualHigherValue": "你的[Strength]和[Dexterity][Trait:Singular]数量均取两者中的较高值。",
     "SlowedEnemiesTakeIncreasedDamageEqualToMovementSpeedReduction": "被减速的[Enemy:Plural]受到的[Damage]提高，幅度等于其[MovementSpeed]的总降幅。",
     "SlowedEnemiesTakeIncreasedDamageConversionOfMovementSpeedReduction": "被减速的[Enemy:Plural]受到的[Damage]提高，幅度等于其[MovementSpeed]总降幅的{8}。",
-    "SlowedEnemiesTakeIncreasedDamageConversionOfMovementSpeedReductionWithCondition": "被减速的[Enemy:Plural]受到的[Damage]提高，幅度等于其[MovementSpeed]总降幅的{8}{5}。",
+    "SlowedEnemiesTakeIncreasedDamageConversionOfMovementSpeedReductionWithCondition": "{5}，被减速的[Enemy:Plural]受到的[Damage]提高，幅度等于其[MovementSpeed]总降幅的 {8}。",
     "ImmuneToGroundEffects": "你[Immune]地面效果。",
     "UnaffectedByGroundEffects": "你不受地面效果影响。",
     "YouCountAsStandingStill": "你被视为[StandingStill]。",
@@ -2455,7 +2455,7 @@
     "StatusEffectStackAdditionallyAppliesNoCurrent": "每层{1}额外施加{0}。",
     "StatusEffectStackAdditionallyAppliesDamageTaken": "每层{1}对所受伤害的额外影响为{0}。{2}",
     "StatusEffectStackAdditionallyAppliesDamageTakenNoCurrent": "每层{1}对所受伤害的额外影响为{0}。",
-    "StatusEffectStackAdditionallyAppliesDamageTakenWithCondition": "每层{1}对所受伤害的额外影响为{0}{5}。{2}",
+    "StatusEffectStackAdditionallyAppliesDamageTakenWithCondition": "{5}，每层{1}使所受伤害额外受到 {0} 影响。{2}",
     "ConditionFirstGainStat": "获得{0}。",
     "ConditionFirstGainStatWithCondition": "{5}，获得{0}。",
     "ExplosionDamageInflictsStatusEffect": "你的[Explosion][Damage]施加{1}。",
