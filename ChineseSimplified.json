@@ -1910,7 +1910,7 @@
     "OnBomb": "使用炸弹时",
     "UponAcquiringTrait": "获得此[Trait:Singular]时",
     "OnPickup": "拾取时",
-    "OnUtilityStatPickup": "拾取{0}个[Pickup:Singular]时",
+    "OnUtilityStatPickup": "拾取{0}[Pickup:Singular]时",
     "OnUtilityStatFood": "每当你吃下 {0} 份[Food]时",
     "OnNPCGainedAffection": "[HideoutMember]获得[Affection]时",
     "OnPowerup": "拾取[Powerup]时",

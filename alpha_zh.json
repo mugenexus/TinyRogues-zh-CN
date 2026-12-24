@@ -6734,7 +6734,8 @@
     "Gain [Buff:Singular], [Debuff:Singular] and [Ailment:Singular] [SecondsDuration] equal to {8} of your Modifier to {1}. {2}": "获得等同于你{1}修正值 {8} 的[Buff:Singular]、[Debuff:Singular]和[Ailment:Singular][SecondsDuration]。{2}",
     "While [StandingStill], hits outside [Weakspot:Plural] count as [Weakspot] Hits and gain {0} of your [WeakspotDamageBonus]. {1}": "[StandingStill]时，击中[Weakspot:Plural]以外的位置也视为[Weakspot]命中，并获得你[WeakspotDamageBonus]的 {0}。{1}",
     "Your [Accuracy] cannot be lowered.": "你的[Accuracy]无法被降低。",
-    "Modifiers to {1} also apply to the [Ailment:Singular] Buildup of your [Attack:Plural].": "{1}的修正也会作用于你的[Attack:Plural]的[Ailment:Singular]积累量。"
+    "Modifiers to {1} also apply to the [Ailment:Singular] Buildup of your [Attack:Plural].": "{1}的修正也会作用于你的[Attack:Plural]的[Ailment:Singular]积累量。",
+    "On {0} [Pickup:Singular]": "拾取{0}[Pickup:Singular]时"
   },
   "InteractionAndPrompts": {
     "Craft": "制作",
