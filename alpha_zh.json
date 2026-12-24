@@ -6808,7 +6808,10 @@
     "Gains {4} equal to your {1} {5}.\n{2}": "{5}，获得等同于你{1}的{4}。\n{2}",
     "Gain {4} equal to {6} of your Modifier to {1} {5}.\n{2}": "{5}，获得等同于你{1}修正值 {6} 的{4}。\n{2}",
     "{1} additionally applies {0} {5}. {2}": "{5}，{1}额外施加{0}。{2}",
-    "Weapons gain {3} equal to {8} of their {1} {5}.": "{5}，武器获得等同于自身{1} {8} 的{3}。"
+    "Weapons gain {3} equal to {8} of their {1} {5}.": "{5}，武器获得等同于自身{1} {8} 的{3}。",
+    "Summons {0} {1}.": "召唤{0}{1}。",
+    "Spawns {0} [Enemy].": "生成{0}[Enemy]。",
+    "{0} [Enemy:Plural] killed in that [Floor]": "在该[Floor]内击杀 {0} 名[Enemy:Plural]"
   },
   "InteractionAndPrompts": {
     "Craft": "制作",

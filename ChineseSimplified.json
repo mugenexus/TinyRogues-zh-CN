@@ -964,7 +964,7 @@
     "CompanionDisplayName": "{0} {1}",
     "CompanionSummonItemType": "{0}召唤物品",
     "ConsumableTypeLabel": "{0} / {1}",
-    "SummonsCompanion": "召唤{0}个{1}。",
+    "SummonsCompanion": "召唤{0}{1}。",
     "CompanionDetails": "{0}详情",
     "ArmorOfAgathysGrantOrbital": {
       "Singular": "获得 {1} 个{0}[Orbital:Singular]，施加[StatusEffect:Frost]。",
@@ -2163,7 +2163,7 @@
     "LoseStatusEffectAll": "失去所有层数的{0}。",
     "RemoveStatusEffectAll": "移除所有层数的{0}。",
     "RemoveStatusEffectAllOnYou": "移除自身所有层数的{0}。",
-    "SpawnsEnemy": "生成{0}个[Enemy]。",
+    "SpawnsEnemy": "生成{0}[Enemy]。",
     "SummonHideoutNpc": "召唤{0}。",
     "GainRandomNpcAffection": "随机一名[HideoutMember]获得\n{0}[Affection]。",
     "TroubadourGarbOnEnterHideout": "每当进入[TheRogueHideout]时",
@@ -2281,7 +2281,7 @@
       "singular": "在该[Room]内击杀的每个[Enemy:Singular]",
       "plural": "在该[Room]内击杀的每{0}个[Enemy:Plural]"
     },
-    "EnemiesKilledInThatFloor": "在该[Floor]内击杀的每{0}个[Enemy:Plural]",
+    "EnemiesKilledInThatFloor": "在该[Floor]内击杀 {0} 名[Enemy:Plural]",
     "SalvagedMeleeWeapon": "每件已分解的[Melee][Weapon:Singular]",
     "SalvagedRangedWeapon": "每件已分解的[Ranged][Weapon:Singular]",
     "SalvagedMagicWeapon": "每件已分解的[Magic][Weapon:Singular]",
