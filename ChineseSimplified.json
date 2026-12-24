@@ -4957,8 +4957,8 @@
       "icon": "heart"
     },
     "GlassHeartContainer": {
-      "singular": "玻璃之心容器",
-      "plural": "玻璃之心容器",
+      "singular": "玻璃容器",
+      "plural": "玻璃容器",
       "color": "SoulBlue",
       "icon": "glass_heart"
     },
