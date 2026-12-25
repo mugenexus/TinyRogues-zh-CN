@@ -948,8 +948,8 @@
       "Plural": "获得 {1} 个{0}[Companion:Plural]。"
     },
     "GrantsCompanionPer": {
-      "Singular": "每有{1}，获得 {0} 个[Companion:Singular]。",
-      "Plural": "每有{1}，获得 {0} 个[Companion:Plural]。"
+      "Singular": "每{1}，获得 {0} 个[Companion:Singular]。",
+      "Plural": "每{1}，获得 {0} 个[Companion:Plural]。"
     },
     "OrbitalsCanTriggerShock": "你的[Orbital:Plural]可以触发[StatusEffect:Shock]。",
     "GainOrbital": {
@@ -957,8 +957,8 @@
       "Plural": "获得 {1} 个{0}[Orbital:Plural]。"
     },
     "GainOrbitalPer": {
-      "Singular": "每有{2}，获得 {1} 个{0}[Orbital:Singular]。{3}",
-      "Plural": "每有{2}，获得 {1} 个{0}[Orbital:Plural]。{3}"
+      "Singular": "每{2}，获得 {1} 个{0}[Orbital:Singular]。{3}",
+      "Plural": "每{2}，获得 {1} 个{0}[Orbital:Plural]。{3}"
     },
     "OrbitalDisplayName": "{0} {1}",
     "CompanionDisplayName": "{0} {1}",
@@ -2060,8 +2060,8 @@
       "Plural": "获得 {1} 层{0}。"
     },
     "GainStatusEffectStacksPer": {
-      "Singular": "每有{2}，获得 {1} 层{0}。",
-      "Plural": "每有{2}，获得 {1} 层{0}。"
+      "Singular": "每{2}，获得 {1} 层{0}。",
+      "Plural": "每{2}，获得 {1} 层{0}。"
     },
     "InflictStatusEffect": "施加{0}。",
     "InflictStatusEffectToYourself": "对自身施加{0}。",
@@ -3051,7 +3051,7 @@
     "ClassStoryPirate": "初出茅庐的海盗船长，梦想统领海上最令人畏惧的船队。",
     "ClassPassiveCaptain": "随着你的[Bounty]增长，你可以在[TheRogueHideout]的[EntityName:PirateBountyBoard]处招募一队海盗[Companion:Plural]。",
     "ClassSkillParrley": "将火药桶滚向[Enemy:Plural]并引爆。",
-    "ClassStoryPyromancer": "一位精通火之艺术的圣人，可以烧毁所有胆敢闯入他们道路的人。",
+    "ClassStoryPyromancer": "精通火焰之道的智者，将所有胆敢挡路之人化作灰烬。",
     "ClassSkillFlameWall": "唤出一道[Fire]墙，穿过火墙的射击会点燃[Enemy:Plural]。",
     "ClassStoryRanger": "敏捷的游侠，喜欢从范围内击倒敌人。",
     "ClassSkillPowerShot": "蓄力强力射击，射出穿透箭矢。",
@@ -4232,7 +4232,7 @@
   },
   "Tooltips": {
     "HintAlchemyLab": "花费[Gold]将一瓶[Potion:Singular]转换为你指定的颜色。",
-    "HintWorkshop": "花费[Scraps:Plural]制作[Charm:Plural]，提升从[Helmet:Singular]、[BodyArmor:Singular]、[Gloves]或[Boots]获得的统计属性。",
+    "HintWorkshop": "花费[Scraps:Plural]制作[Charm:Plural]，提升从[Helmet:Singular]、[BodyArmor:Singular]、[Gloves]或[Boots]获得的属性。",
     "HintSacredGrove": "花费[Souls:Plural]召唤或强化灵狼、灵熊、灵鹰或灵鹿。",
     "MasteryTreeTitle": "精通树",
     "MasteryTreeProgress": "单局通关的[Floor:Plural]越多，获得的精通经验越多。每提升一级精通可获得[1]点。",
@@ -7467,6 +7467,13 @@
     "AbyssFirstFloor": "深渊之底",
     "AbyssSecondFloor": "深渊阶梯",
     "AbyssFinale": "卡俄斯",
+    "GornhothComputer": "戈恩霍斯的电脑",
+    "GornhothApparition": "戈恩霍斯的幻影",
+    "InternComputer": "无薪实习生的电脑",
+    "RubyDevComputer": "RubyDev 的电脑",
+    "RubyDevApparition": "RubyDev 的幻影",
+    "ThorceComputer": "索尔斯的电脑",
+    "ThorceApparition": "索尔斯的幻影",
     "CampaignBridgeEnding": "胜利",
     "PlaceholderMimic": "宝箱怪",
     "MasteryTravelLight": "驮骡",
@@ -11211,6 +11218,40 @@
     "AlchemyLabChooseColor": "转化{0}？（{1} [Gold]）",
     "WorkshopCraftingPrompt": "要制作强化部件吗？",
     "WorkshopInsufficientScrap": "制作强化部件需要{0} [Scraps]。",
+    "GornhothScreen": "*好像有人在担心\n存档会被删掉。\n但愿别发生这种事。*",
+    "GornhothMilk": "谁来救救我。\n我需要一杯牛奶。",
+    "GornhothFeatures1": "说实话，我也不知道\n自己为什么会在这儿。",
+    "GornhothFeatures2": "我做的东西全被RubyDev\n从测试版里删掉了。",
+    "GornhothFeatures3": "玩得开心吗？",
+    "GornhothFeatures4": "存档系统能正常用吗？",
+    "GornhothDog": "*他好像暂时离开了。*\n*你听见背景里传来他和一只\n特别特别小的狗玩耍的声音。*",
+    "InternBoot": "显示器上贴着一张便签。\n“无薪实习生专用电脑。”\n要开机吗？",
+    "InternDesktop": "桌面上只有两个文件。\n\n你想打开哪一个？",
+    "InternReadmeFile": "readme.txt",
+    "InternResetFile": "reset.exe",
+    "InternReadme1": "嗨，我是RubyDev！\n感谢你来玩这次的测试版！",
+    "InternReadme2": "呃……请对我们温柔一点。\n最近大家压力都有点大。",
+    "InternReadme3": "昨天看到一条漏洞报告，我还想，\n“有这工夫提工单，\n怎么不直接把它修了？”",
+    "InternReadme4": "结果那工单是我自己提的。",
+    "InternReadme5": "呃……总之，\n走之前能帮我运行一下\nreset.exe 吗？",
+    "InternConfirmReset": "运行 reset.exe 吗？",
+    "InternGameOver": "<j=once>游戏结束</j>",
+    "OfficeSilence": "...",
+    "RubyDevScreen": "*有人正在制作游戏界面。\n到处乱成一团，\n看样子赶得很急。*",
+    "RubyDevEmergency1": "<j=once>设计出了大问题！</j>\n玩家们都在说，\n咱们把游戏毁了！",
+    "RubyDevEmergency2": "快！给游戏叫辆救护车！",
+    "RubyDevEnergy1": "今天真难得，\n我得喝两罐能量饮料。",
+    "RubyDevEnergy2": "好吧，我承认。\n过去两周的每一天\n都这么难得。",
+    "RubyDevChatter1": "要是不用兼职\n当职业弹幕选手刷“xdd”，\n做游戏也不至于\n有这么大压力。",
+    "RubyDevChatter2": "挣得不多，\n但好歹是正经活儿。",
+    "ThorceScreen": "*有人在设计一场新的\n首领战。\n看着好像有点不平衡。*",
+    "ThorceCoffee1": "想喝杯咖啡。\n现在几点了？",
+    "ThorceCoffee2": "坏了，得赶紧喝，\n不然晚上睡不着了。",
+    "ThorceHeadset": "*你听见他的耳机里\n有人在说德语。*\n*好像提到了什么“Gomme模式”。*",
+    "ThorceQuestion": "嘿，RubyDev，能抽空\n问你个问题吗？",
+    "ThorceHello": "Gornhoth，在吗？",
+    "ThorceAFK": "他俩好像招呼都没打\n就一起离开了。",
+    "ThorceBruv": "哥们儿……",
     "DeathCorridorWraith1": "你的血肉仍束缚于这个世界。\n你可以继续尝试，但我告诉你：\n你别无选择！",
     "DeathCorridorWraith2": "无论你反抗还是接受命运，\n死亡都无可避免！",
     "DeathCorridorWraith3": "无论你多少次\n摧毁我的肉身，\n我仍有足够的力量阻止你！",
