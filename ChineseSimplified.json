@@ -1128,7 +1128,7 @@
     "WeaponQuirkStatGain": "[WeaponQuirk:Plural]提供的属性{0}",
     "WeaponMasteryWeaponCounts": "你视为手持{0}把[Sword:Singular]、{0}把[Axe:Singular]、{0}把[Mace:Singular]和{0}把[Dagger:Singular]。",
     "QuiverStatGain": "[Quiver:Plural]提供的属性{0}",
-    "CompanionAppliedStatGain": "作用于你的[Companion:Plural]的效果所提供的属性{0}",
+    "CompanionAppliedStatGain": "对[Companion:Plural]生效的效果属性加成 {0}",
     "HeartContainerScalingStatGain": "随[HeartContainer:Plural]数量提升的效果所提供的属性{0}",
     "TipsinessStatGain": "[StatusEffect:Tipsiness]提供的属性{0}",
     "FarRangeRequiredStatGain": "要求处于[FarRange]的效果所提供的属性{0}",

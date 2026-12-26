@@ -6858,7 +6858,8 @@
     "{0} {5}": "{5}，{0}",
     "Slowed [Enemy:Plural] take increased [Damage] equal to {8} of the total reduction of their [MovementSpeed] {5}.": "{5}，被减速的[Enemy:Plural]受到的[Damage]提高，幅度等于其[MovementSpeed]总降幅的 {8}。",
     "Each stack of {1} additionally applies {0} taken {5}. {2}": "{5}，每层{1}使所受伤害额外受到 {0} 影响。{2}",
-    "{0} per equipped {1} {5}": "{5}，每装备 1 件{1}，{0}"
+    "{0} per equipped {1} {5}": "{5}，每装备 1 件{1}，{0}",
+    "{0} Stats from Effects that apply to your [Companion:Plural]": "对[Companion:Plural]生效的效果属性加成 {0}"
   },
   "InteractionAndPrompts": {
     "Craft": "制作",
