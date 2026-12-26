@@ -937,11 +937,11 @@
     "HiredDoggo": "{0}随你同行，靠近密室时会吠叫。",
     "GainCompanion": {
       "Singular": "获得 {1} 个{0}[Companion:Singular]，提供{2}。",
-      "Plural": "获得 {1} 个{0}[Companion:Plural]，各自提供{2}。"
+      "Plural": "获得 {1} 个{0}[Companion:Plural]，提供{2}。"
     },
     "GainCompanionWithCurrentInfo": {
       "Singular": "获得 {1} 个{0}[Companion:Singular]，提供{2}。{3}",
-      "Plural": "获得 {1} 个{0}[Companion:Plural]，各自提供{2}。{3}"
+      "Plural": "获得 {1} 个{0}[Companion:Plural]，提供{2}。{3}"
     },
     "GainCompanionNoEffect": {
       "Singular": "获得 {1} 个{0}[Companion:Singular]。",
