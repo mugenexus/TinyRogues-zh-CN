@@ -6609,7 +6609,7 @@
     "Salvaging grants {0} instead of [Scraps:Plural] at {1}x value {2}.": "{2}，分解不再提供[Scraps:Plural]，改为按{1}倍价值提供{0}。",
     "{0} Effect of your Job": "你的副职效果{0}",
     "Gain a Stat Bonus from {0} random [Potion:Singular]. <c=grey>(upsides only)</c>": "从 {0} 瓶随机[Potion:Singular]中获得属性加成。<c=grey>（仅保留增益）</c>",
-    "Gain a Stat Bonus from each of {0} random [Potion:Plural]. <c=grey>(upsides only)</c>": "从 {0} 瓶随机[Potion:Plural]中各自获得属性加成。<c=grey>（仅保留增益）</c>",
+    "Gain a Stat Bonus from each of {0} random [Potion:Plural]. <c=grey>(upsides only)</c>": "从 {0} 瓶随机[Potion:Plural]中获得属性加成。<c=grey>（仅保留增益）</c>",
     "This [Skill:Singular] now counts as a [TwoHanded] [Attack:Singular] instead of a [OneHanded] [Attack:Singular].": "此[Skill:Singular]不再视为[OneHanded][Attack:Singular]，改为视为[TwoHanded][Attack:Singular]。",
     "Each successive hit on the same enemy is {0} as effective as the previous hit.": "对同一敌人的每次连续命中，其效果均为上一次命中的 {0}。",
     "Kill {0} [Undead] [Enemy:Singular]": "击杀 {0} 名[Undead][Enemy:Singular]",

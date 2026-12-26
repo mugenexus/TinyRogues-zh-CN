@@ -179,7 +179,7 @@
     "BrewPotions": "选择一种[Potion:Singular]颜色，然后召唤[GoldenCauldron]，为你酿造 {0} 瓶该颜色的[Potion:Singular]。",
     "RandomPotionUpsides": {
       "one": "从 {0} 瓶随机[Potion:Singular]中获得属性加成。<c=grey>（仅保留增益）</c>",
-      "other": "从 {0} 瓶随机[Potion:Plural]中各自获得属性加成。<c=grey>（仅保留增益）</c>"
+      "other": "从 {0} 瓶随机[Potion:Plural]中获得属性加成。<c=grey>（仅保留增益）</c>"
     },
     "PreparedBundleContents": "内含{0}件物品。",
     "ScrollPouchContents": {
