@@ -8,8 +8,9 @@ import zipfile
 from collections import Counter, defaultdict
 from pathlib import Path
 
-TOKEN = re.compile(r'\{[^{}]*\}|\[[^\]]*\]|<[^>]*>|\n')
-FORMS = {'singular', 'plural', 'default', 'one', 'other'}
+TOKEN = re.compile(r'\{[^{}]*\}|\[[^\]]*\]|<[^>]*>')
+FORMS = {'singular', 'plural', 'Singular', 'Plural', 'default', 'one', 'other',
+         'knife', 'halberd', 'gardenFork', 'smgs', 'tag'}
 
 
 def unique(pairs):
@@ -61,6 +62,9 @@ def build(source, output, community=None):
                 if not isinstance(en, str):
                     raise ValueError((section, key, form))
                 zh = rules.get(section, {}).get(en)
+                # Identical English strings can name different skills and effects.
+                if isinstance(zh, dict):
+                    zh = zh[key]
                 if zh is None and extra and en not in ('readme.txt', 'reset.exe'):
                     candidate = extra.get(section, {}).get(key)
                     if forms:
@@ -74,7 +78,16 @@ def build(source, output, community=None):
                         zh = candidate
                         imported += 1
                 elif zh is not None:
-                    if TOKEN.findall(en) != TOKEN.findall(zh) or not zh.strip():
+                    expected = Counter(TOKEN.findall(en))
+                    # Only these descriptions repeat the name as the subject of the second sentence.
+                    if (section == 'EffectDescriptions' and expected['{0}'] == 1
+                            and (key in ('GainCompanion', 'GainCompanionWithCurrentInfo')
+                                 or key.endswith('GrantOrbital'))
+                            and zh.count('「{0}」') == 2):
+                        expected['{0}'] += 1
+                    if (expected != Counter(TOKEN.findall(zh))
+                            or re.findall('<[^>]*>', en) != re.findall('<[^>]*>', zh)
+                            or not zh.strip()):
                         raise ValueError((section, key, en, zh))
                     used.add((section, en))
                 if zh is None:
