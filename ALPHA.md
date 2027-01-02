@@ -1,12 +1,14 @@
-# Tiny Rogues 简体中文 Alpha 27722554 R1
+# Tiny Rogues 简体中文 Alpha 27734119 R1
 
-仅适用于 Steam Alpha 构建 27722554，不适用于正式版。请下载发行附件 `TinyRogues_zh_CN_alpha_27722554_r1.zip`，解压后按以下步骤直接安装。
+仅适用于 Steam Alpha 构建 27734119，不适用于正式版。请下载发行附件 `TinyRogues_zh_CN_alpha_27734119_r1.zip`，解压后按以下步骤直接安装。
 
-本发行包已直接打包整合版 `ChineseSimplified.json`（共翻译 9,345 个字段），无需再手动运行脚本合并。
+本发行包已直接打包整合版 `ChineseSimplified.json`（共翻译 9,352 个字段），无需再手动运行脚本合并。
 
 ## 更新内容
 
-- **适配 Steam Alpha Build 27722554（清理 710 条过期规则，补译 420 条新增/变更规则）**：
+- **适配 Steam Alpha Build 27734119（清理 2 条过期规则，补译 7 条新增/变更规则）**：
+  - 补译环绕物/攻击/伙伴命中触发条件、多次鲁莽一击复数模板、陨石单数名，并适配暗影/陨石触发次数的动态占位符模板。
+- **包含 Build 27722554 及前序修订**：
   - 完整汉化铁砧锻造与精工系统（未完成装备、精工词条、亲和与倾向、武器/副手特性说明）及拆解模式（按稀有度/即时/默认确认提示）。
   - 补齐「超脱」新增与改名词条（`UncommonEquipmentStatGain`、`CommonAndUncommonItemsCountAsLegendary`）、香炉/提灯/遗物/锻造粉/种子/光环复数及新版环绕物模板。
 - **动态模板与机制标签修订**：

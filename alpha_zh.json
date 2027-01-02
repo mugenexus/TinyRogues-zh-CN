@@ -5556,7 +5556,8 @@
     "Utility Tendency": "功能倾向",
     "Victory": "胜利",
     "Wealth Affinity": "财富亲和",
-    "relic orb": "遗物宝珠"
+    "relic orb": "遗物宝珠",
+    "Meteor": "陨石"
   },
   "EffectDescriptions": {
     "Create a Thunderous Cloud for {1} which inflicts [StatusEffect:Wet] to nearby [Enemy:Plural] and triggers [ThunderStrike:Plural] every {0}.": "生成持续 {1} 的雷云，将[StatusEffect:Wet]施加给附近的[Enemy:Plural]，并触发[ThunderStrike:Plural]，间隔为 {0}。",
@@ -7423,8 +7424,6 @@
     "Triggers {0}.": "触发{0}。",
     "Trigger {0}.": "触发{0}。",
     "Triggers {0} that deals guaranteed [CriticalHit:Plural].": "触发必定造成[CriticalHit:Plural]的{0}。",
-    "Trigger 3 {0} that deal guaranteed [CursedHit:Plural].": "触发3次必定造成[CursedHit:Plural]的{0}。",
-    "Trigger 3 {0} that each have a 10% chance to spawn a [StatusEffect:MeteorPowerup].": "触发3次{0}，每次有10%几率生成一个[StatusEffect:MeteorPowerup]。",
     "Trigger {0} on all [Enemy:Plural] in the Room.": "对房间内所有[Enemy:Plural]触发{0}。",
     "Spawn {0}.": "生成{0}。",
     "Inflict {1} to the nearest [Enemy].": "对最近的[Enemy]施加{1}。",
@@ -7768,7 +7767,13 @@
     "point of [Affection] your [HideoutMember:Plural] have": "点[HideoutMember:Plural]拥有的[Affection]",
     "{0} Stats from [OffhandItem:Plural] Items": "[OffhandItem:Plural]物品提供的属性加成{0}",
     "{0} Stats from [Uncommon] [Equipment] Items": "[Uncommon][Equipment]物品提供的属性加成{0}",
-    "{0} Stats from adjacent [Charm:Plural]": "相邻[Charm:Plural]提供的属性加成{0}"
+    "{0} Stats from adjacent [Charm:Plural]": "相邻[Charm:Plural]提供的属性加成{0}",
+    "On any [Orbital:Singular] Hit": "任意[Orbital:Singular]命中时",
+    "On [Attack:Singular], [Orbital:Singular] or [Companion:Singular] Hit": "[Attack:Singular]、[Orbital:Singular]或[Companion:Singular]命中时",
+    "Your next {0} [Attack:Plural] or [Skill:Plural] deal guaranteed [RecklessHit:Plural].": "你的下 {0} 次[Attack:Plural]或[Skill:Plural]必定打出[RecklessHit:Plural]。",
+    "Trigger {1} {0} that deal guaranteed [CursedHit:Plural].": "触发 {1} 次必定造成[CursedHit:Plural]的{0}。",
+    "Trigger {1} {0} that has a {2} chance to spawn a [StatusEffect:MeteorPowerup].": "触发 {1} 次{0}，有 {2} 几率生成一个[StatusEffect:MeteorPowerup]。",
+    "Trigger {1} {0} that each have a {2} chance to spawn a [StatusEffect:MeteorPowerup].": "触发 {1} 次{0}，每次有 {2} 几率生成一个[StatusEffect:MeteorPowerup]。"
   },
   "InteractionAndPrompts": {
     "Craft": "制作",

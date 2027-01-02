@@ -1845,6 +1845,8 @@
       "plural": "进行{0}次攻击时"
     },
     "OnHit": "命中时",
+    "OnOrbitalHit": "任意[Orbital:Singular]命中时",
+    "OnAttackOrbitalOrCompanionHit": "[Attack:Singular]、[Orbital:Singular]或[Companion:Singular]命中时",
     "OnWeakspotHit": "命中[Weakspot]时",
     "OnSkillHit": "技能命中时",
     "OnSkillNonWeakspotKillingHit": "技能命中[Weakspot:Plural]以外部位并击杀时",
@@ -2121,7 +2123,10 @@
     "NextSkillGuaranteedRecklessHit": "下一次[Skill]必定造成[RecklessHit]。",
     "NextSkillGuaranteedTacticalHit": "下一次[Skill]必定造成[TacticalHit]。",
     "NextSkillGuaranteedCriticalHit": "下一次[Skill]必定造成[CriticalHit]。",
-    "NextAttackOrSkillGuaranteedRecklessHit": "下一次[Attack]或[Skill]必定造成[RecklessHit]。",
+    "NextAttackOrSkillGuaranteedRecklessHit": {
+      "singular": "下一次[Attack]或[Skill]必定造成[RecklessHit]。",
+      "plural": "你的下 {0} 次[Attack:Plural]或[Skill:Plural]必定打出[RecklessHit:Plural]。"
+    },
     "NextAttackOrSkillGuaranteedCriticalHit": "下一次[Attack]或[Skill]必定造成[CriticalHit]。",
     "AttractPickups": "吸引[Pickup:Plural]。",
     "OpenAnyLock": "打开任意[Lock]。",
@@ -2198,8 +2203,11 @@
     "Triggers": "触发{0}。",
     "TriggerNamedEffect": "触发{0}。",
     "TriggersNamedEffectThatDealsGuaranteedCriticalHits": "触发必定造成[CriticalHit:Plural]的{0}。",
-    "TriggerThreeShadowsGuaranteedCursedHits": "触发3次必定造成[CursedHit:Plural]的{0}。",
-    "TriggerThreeMeteorsWithMeteorPowerupChance": "触发3次{0}，每次有10%几率生成一个[StatusEffect:MeteorPowerup]。",
+    "TriggerThreeShadowsGuaranteedCursedHits": "触发 {1} 次必定造成[CursedHit:Plural]的{0}。",
+    "TriggerThreeMeteorsWithMeteorPowerupChance": {
+      "singular": "触发 {1} 次{0}，有 {2} 几率生成一个[StatusEffect:MeteorPowerup]。",
+      "plural": "触发 {1} 次{0}，每次有 {2} 几率生成一个[StatusEffect:MeteorPowerup]。"
+    },
     "TriggerNamedEffectOnAllEnemiesInRoom": "对房间内所有[Enemy:Plural]触发{0}。",
     "Spawns": "生成{0}。",
     "InflictStatusEffectToAllEnemies": {
@@ -2516,6 +2524,7 @@
     "OnMeleeAttackHit": "[Melee][Attack]命中时",
     "OnExplosion": "每当你引发[Explosion:Singular]时",
     "TriggerClusterExplosion": "触发一次{0}。",
+    "TriggerChainLightning": "触发一次{0}。",
     "GrenadierClusterHint": "这些[Explosion:Plural]可对同一[Enemy:Singular]造成全额[Damage]。",
     "OnCrushingHit": "造成[CrushingHit]时",
     "OnSalvageMagicWeapon": "分解[Magic][Weapon:Singular]时",
@@ -9893,7 +9902,11 @@
     "BolaExplosion": "绳索爆炸",
     "PaperBombExplosion": "起爆符爆炸",
     "MeteorShower": "流星雨",
-    "ApocalypseMeteors": "陨石",
+    "ApocalypseMeteors": {
+      "default": "陨石",
+      "singular": "陨石",
+      "plural": "陨石"
+    },
     "IcicleBarrage": "一轮冰锥弹幕",
     "KnifeKick": "刀刃踢",
     "LightningStorm": "雷暴",
